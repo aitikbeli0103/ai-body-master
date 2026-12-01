@@ -16,7 +16,11 @@
 <title>AI Body Master</title>
 <style>
 html,body{margin:0;padding:0;height:100%;background:#fcf3ee;overflow:hidden}
-iframe{display:block;border:0;width:100vw;height:100vh;height:100dvh}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+iframe{display:block;border:0;width:100%;flex:1;min-height:0}
+.guide{display:flex;align-items:center;justify-content:center;box-sizing:content-box;min-height:44px;padding:0 16px env(safe-area-inset-bottom);
+  color:#141a4a;font-size:14px;font-weight:600;line-height:1.35;text-align:center;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","PingFang SC","Microsoft YaHei",sans-serif}
 .splash{position:fixed;top:0;right:0;bottom:0;left:0;z-index:10;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:24px;
   background:linear-gradient(165deg,#fde8ef 0%,#f5ecff 52%,#e8f1ff 100%);color:#14143f;text-align:center;
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","PingFang SC","Microsoft YaHei",sans-serif;
@@ -47,6 +51,7 @@ iframe{display:block;border:0;width:100vw;height:100vh;height:100dvh}
   </div>
 </div>
 <iframe id="app" title="AI Body Master" allow="fullscreen" aria-hidden="true"></iframe>
+<a id="guide" class="guide" href="health/en/index.html">Health guide: 1,852 conditions and symptoms</a>
 <noscript><style>#msg,.ring{display:none}.splash{opacity:1;animation:none}</style></noscript>
 <script>
 /* Start-up page. The app itself (app.html, about 7 MB) is one big file.
@@ -86,6 +91,18 @@ iframe{display:block;border:0;width:100vw;height:100vh;height:100dvh}
   var tx = T[lang];
   document.documentElement.lang = lang;
   retry.textContent = tx.retry;
+
+  /* the visible link under the app to the health guide, in the same language; it follows a language change made inside the app */
+  var GUIDE = { en: 'Health guide: 1,852 conditions and symptoms', zh: '健康指南：1852 种疾病与症状',
+                ms: 'Panduan kesihatan: 1852 keadaan kesihatan dan gejala', id: 'Panduan kesehatan: 1852 kondisi kesehatan dan gejala' };
+  function showGuide(l) {
+    var a = document.getElementById('guide');
+    a.href = 'health/' + l + '/index.html';
+    a.textContent = GUIDE[l];
+    a.lang = l;
+  }
+  showGuide(lang);
+  window.addEventListener('storage', function (e) { if (e.key === 'abm-lang' && GUIDE[e.newValue]) showGuide(e.newValue); });
 
   var timers = [], shown = false, runId = 0;
   function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
