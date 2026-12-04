@@ -37,7 +37,10 @@
       "id": "bladder7",
       "look": "points",
       "dur": "1:58",
-      "poster": "videos/bladder-lesson7-poster.jpg",
+      "poster": {
+        "en": "videos/bladder-lesson7-poster-en.jpg",
+        "zh": "videos/bladder-lesson7-poster-zh.jpg"
+      },
       "src": {
         "en": "videos/bladder-lesson7-en.mp4",
         "zh": "videos/bladder-lesson7-zh.mp4"
