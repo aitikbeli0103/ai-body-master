@@ -34,6 +34,26 @@
   },
   "items": [
     {
+      "id": "bladder7",
+      "look": "points",
+      "dur": "1:58",
+      "poster": "videos/bladder-lesson7-poster.jpg",
+      "src": {
+        "en": "videos/bladder-lesson7-en.mp4",
+        "zh": "videos/bladder-lesson7-zh.mp4"
+      },
+      "title": {
+        "en": "Lesson 7: The Bladder Meridian",
+        "zh": "第7课：膀胱经",
+        "ms": "Pelajaran 7: Meridian Pundi Kencing"
+      },
+      "sub": {
+        "en": "Where it runs and how it helps your back and neck feel lighter",
+        "zh": "它走哪里、怎么帮你的腰背颈松一松",
+        "ms": "Di mana ia lalu dan bagaimana ia membantu belakang & leher terasa ringan"
+      }
+    },
+    {
       "id": "tour",
       "look": "pin",
       "dur": "",
