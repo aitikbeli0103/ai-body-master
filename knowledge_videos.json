@@ -57,6 +57,27 @@
       }
     },
     {
+      "id": "gallbladder8",
+      "look": "points",
+      "dur": "1:51",
+      "poster": {
+        "zh": "videos/gallbladder-lesson8-poster-zh.jpg"
+      },
+      "src": {
+        "zh": "videos/gallbladder-lesson8-zh.mp4"
+      },
+      "title": {
+        "en": "Lesson 8: The Gallbladder Meridian",
+        "zh": "第8课：胆经",
+        "ms": "Pelajaran 8: Meridian Hempedu"
+      },
+      "sub": {
+        "en": "Migraine, bitter mouth, poor digestion: how a soothed gallbladder meridian helps",
+        "zh": "偏头痛、口苦、消化不良？胆经怎么疏通",
+        "ms": "Migrain, mulut pahit, penghadaman lemah: cara meridian hempedu dilegakan"
+      }
+    },
+    {
       "id": "tour",
       "look": "pin",
       "dur": "",
