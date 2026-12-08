@@ -78,6 +78,29 @@
       }
     },
     {
+      "id": "gallstones8",
+      "look": "points",
+      "dur": "",
+      "poster": {
+        "en": "videos/gallstones-lesson8-v2-poster-en.jpg",
+        "zh": "videos/gallstones-lesson8-v2-poster-zh.jpg"
+      },
+      "src": {
+        "en": "videos/gallstones-lesson8-v2-en.mp4",
+        "zh": "videos/gallstones-lesson8-v2-zh.mp4"
+      },
+      "title": {
+        "en": "Gastric or gallstones?",
+        "zh": "胃痛？还是胆生石？",
+        "ms": "Gastrik atau batu karang hempedu?"
+      },
+      "sub": {
+        "en": "Lesson 8: 2 minutes to tell them apart",
+        "zh": "第8课：两分钟分清楚",
+        "ms": "Pelajaran 8: 2 minit untuk membezakannya"
+      }
+    },
+    {
       "id": "tour",
       "look": "pin",
       "dur": "",
