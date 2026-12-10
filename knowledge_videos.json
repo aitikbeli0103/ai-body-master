@@ -101,6 +101,69 @@
       }
     },
     {
+      "id": "liver10",
+      "look": "points",
+      "dur": "1:57",
+      "poster": {
+        "zh": "videos/liver-lesson10-poster-zh.jpg"
+      },
+      "src": {
+        "zh": "videos/liver-lesson10-zh.mp4"
+      },
+      "title": {
+        "en": "Lesson 10: The Liver Meridian",
+        "zh": "第10课：肝经",
+        "ms": "Pelajaran 10: Meridian Hati"
+      },
+      "sub": {
+        "en": "Short temper, poor sleep, dry eyes: how a soothed liver meridian helps",
+        "zh": "爱发脾气、失眠、眼睛干？肝经怎么疏通",
+        "ms": "Cepat marah, tidur terganggu, mata kering: cara meridian hati dilegakan"
+      }
+    },
+    {
+      "id": "liverwomen10",
+      "look": "points",
+      "dur": "1:25",
+      "poster": {
+        "zh": "videos/liver-lesson10-women-poster-zh.jpg"
+      },
+      "src": {
+        "zh": "videos/liver-lesson10-women-zh.mp4"
+      },
+      "title": {
+        "en": "Period pain and breast tenderness",
+        "zh": "经前胸胀、经痛别忍！",
+        "ms": "Senggugut dan payudara sakit"
+      },
+      "sub": {
+        "en": "Lesson 10: period and breast discomfort, soothe the liver meridian",
+        "zh": "第10课：月经、乳腺不舒服？疏通肝经",
+        "ms": "Pelajaran 10: haid dan payudara tidak selesa, legakan meridian hati"
+      }
+    },
+    {
+      "id": "livereyes10",
+      "look": "points",
+      "dur": "1:24",
+      "poster": {
+        "zh": "videos/liver-lesson10-eyes-sleep-poster-zh.jpg"
+      },
+      "src": {
+        "zh": "videos/liver-lesson10-eyes-sleep-zh.mp4"
+      },
+      "title": {
+        "en": "Dry eyes and poor sleep",
+        "zh": "眼干失眠，疏通肝经！",
+        "ms": "Mata kering dan susah tidur"
+      },
+      "sub": {
+        "en": "Lesson 10: tired eyes, poor sleep? Soothe the liver meridian first",
+        "zh": "第10课：眼睛累、睡不好？先疏通肝经",
+        "ms": "Pelajaran 10: mata letih, tidur terganggu? Legakan meridian hati dulu"
+      }
+    },
+    {
       "id": "tour",
       "look": "pin",
       "dur": "",
