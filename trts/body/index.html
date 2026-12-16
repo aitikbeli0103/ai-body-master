@@ -408,6 +408,8 @@ html[lang=ms] .prods,html[lang=id] .prods{grid-template-columns:repeat(2,1fr)}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const Q=new URLSearchParams(location.search),EMBED=Q.has("embed");
 if(EMBED)document.documentElement.classList.add("embed");
+/* Inside the AI Body Master app (Treatment tab opens this page full screen with ?in=app): a back arrow that tells the app to close it. */
+if(Q.get("in")==="app")document.addEventListener("DOMContentLoaded",()=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Back");b.textContent="\u2190";b.style.cssText="position:fixed;top:calc(10px + env(safe-area-inset-top));left:10px;z-index:9999;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#143f3c;font-size:22px;font-weight:800;box-shadow:0 3px 12px rgba(0,0,0,.25);cursor:pointer";b.onclick=()=>{try{parent.postMessage({abm:"close",slug:SLUG,lg:lang},location.origin)}catch(e){}};document.body.appendChild(b)});
 const SLUG=Q.get("page")||"back",P=LP_PAGES[SLUG]||LP_PAGES.back,SH=LP_SHARED,UI=SH.ui;
 const lang=Q.get("lang")==="id"&&P.langs.includes("en")?"id":P.langs.includes(Q.get("lang"))?Q.get("lang"):P.langs[0]; /* id: Bahasa Indonesia from data.js (4th T3 argument); ui-id.js stays as a fallback */
 const ML=lang==="id"?"en":lang; /* pictures and videos: Indonesian pages use the English ones */
