@@ -321,7 +321,7 @@ window.LP_PAGES = {
     sayFirst: ["neck"],
     wa: "Hi TikBeli, I have a neck hump. I'd like to book the AI Body Master 1st Trial RM{p} ({l}) with a free assessment.",
     pill: T3("AI Body Master · Neck Hump", "AI Body Master · 富贵包"),
-    hero: { h: [T3("", "脖子后面"), T3("", "鼓起一个包？")], p: T3("", "富贵包不是富贵，是颈部在喊救命。先评估，找出它从哪里来。"), img: "hero-nh", vid: "hero-nh-anim" },
+    hero: { h: [T3("", "脖子后面"), T3("", "鼓起一个包？")], p: T3("", "富贵包不是富贵，是颈部在喊救命。先评估，找出它从哪里来。"), img: "hero-nh", vid: "hero-nh-story-zh" },
     quiz: { h: [T3("", "你的脖子"), T3("", "是这样吗？")], lead: T3("", "[[30岁]]以后很常见，大多数人都忽视它。点选你所有的感受。"),
       items: [[T3("", "颈后鼓起一个包"),"hssym6"],[T3("", "脖子变短变粗"),"nhsym1"],[T3("", "头总往前伸"),"nhsym2"],[T3("", "圆肩驼背"),"nhsym3"],[T3("", "脖子总是酸痛"),"hssym5"],[T3("", "头重头晕"),"hssym4"]] },
     extra: { kicker: T3("", "对你的影响"), h: [T3("", "别把它"), T3("", "当成肥肉。")], items: [
