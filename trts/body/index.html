@@ -17,6 +17,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 section{padding:44px 16px}
 section.w{background:#fff}
 h2{font-size:28px;line-height:1.15;font-weight:800;color:var(--teal);letter-spacing:-.02em}
+h2 .hb{font-size:1.55em;font-weight:800;color:var(--red);line-height:1;letter-spacing:0}
+h2 em .hb{color:var(--red)}
 h2 em,h3.sub em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 62%,var(--mint-2) 62%)}
 .kicker{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--mint);padding:6px 12px;border-radius:99px;margin-bottom:12px}
 .lead{color:var(--grey);font-size:17px;line-height:1.55;margin-top:10px}
@@ -245,7 +247,8 @@ html[lang^=zh] .seg text{font-size:20px} /* the wheel is scaled down: 20 here sh
 .center{position:absolute;inset:25.7%;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 4px #fff,0 0 0 7px #ff8b63,0 12px 30px rgba(0,0,0,.5)}
 .center img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:0;transform:scale(1.12);transition:opacity .6s,transform 3s ease-out}
 .center img.on{opacity:1;transform:none}
-.rcap{position:absolute;left:0;right:0;bottom:0;padding:26px 34px 10px;text-align:center;font-size:15px;font-weight:800;line-height:1.2;color:#fff;background:linear-gradient(transparent,rgba(8,31,30,.9))}
+.rcap{position:absolute;left:0;right:0;bottom:0;padding:34px 24px 24px;text-align:center;font-size:22px;font-weight:800;line-height:1.1;color:#fff;letter-spacing:.02em;text-shadow:0 2px 8px rgba(0,0,0,.5);background:linear-gradient(transparent,rgba(8,31,30,.92))}
+.bencap b{display:none!important}
 .bencap{text-align:center;margin-top:20px;min-height:150px;background:#fff;border-radius:18px;padding:16px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
 .bencap small{display:block;font-size:15px;color:var(--grey);font-weight:700}
 .bencap b{display:block;font-size:21px;color:var(--teal);line-height:1.2;margin-top:4px}
@@ -289,11 +292,21 @@ html[lang^=zh] .seg text{font-size:20px} /* the wheel is scaled down: 20 here sh
 .rfst.on{border-color:var(--teal);background:var(--mint)}
 .rfst.on i{background:var(--teal);color:#fff}
 .rfst.on span{color:var(--teal)}
+.rfh{position:absolute;right:5px;transform:translateY(-50%);display:flex;align-items:center;gap:7px;padding:4px 5px 4px 12px;border-radius:999px;background:#fff;border:0;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.28);-webkit-tap-highlight-color:transparent}
+.rfh span{font-size:22px;font-weight:800;line-height:1;color:var(--teal-d)}
+.rfh i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-size:24px;font-weight:800;line-height:1;transition:.2s}
+.rfh.on{background:var(--teal);box-shadow:0 0 0 3px #fff,0 3px 10px rgba(0,0,0,.3)}
+.rfh.on span{color:#fff}
+.rfh.on i{transform:rotate(45deg)}
+.rfpop{position:absolute;left:8px;right:27%;top:8px;padding:10px 12px;border-radius:12px;background:rgba(8,31,30,.84);color:#fff;font-size:19px;font-weight:700;line-height:1.3}
+.rfpop mark{background:none;color:#ffd27a;font-weight:800;font-size:1.35em}
 /* can help */
 .can{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
 .can div{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.07);transition:.35s;outline:3px solid transparent;outline-offset:-3px;text-align:center}
 .can img{width:100%;aspect-ratio:335/265;object-fit:cover}
 .can b{display:block;font-size:15px;color:var(--teal);padding-top:8px}
+.can b .c1{font-style:normal;font-size:26px;font-weight:800;line-height:1;margin-right:2px;color:var(--red)}
+h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .can span{display:block;font-size:15px;line-height:1.25;font-weight:600;color:var(--grey);padding:3px 5px 10px;min-height:44px}
 .can div.on{outline-color:var(--teal);transform:translateY(-3px);box-shadow:0 10px 20px rgba(31,95,91,.25)}
 /* tabs */
@@ -402,6 +415,87 @@ html[lang=ms] .prods,html[lang=id] .prods{grid-template-columns:repeat(2,1fr)}
 .final{background:linear-gradient(180deg,var(--bg),#e3efeb)}
 .embed body{padding-bottom:0}
 .embed .offer{position:static}
+/* page-only story blocks (P.learn), first used on the neck hump page */
+.cmp{position:relative;margin-top:18px;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,63,60,.16);aspect-ratio:3/4;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.cmp>img,.cmpa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmpa{position:absolute;inset:0;transition:opacity .8s ease}
+.cmp .ct1,.cmp .ct2{transition:opacity .6s}
+.cmpl{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.35)}
+.cmpl b{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:var(--teal);font-size:20px;font-weight:800;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.cmp .ct1,.cmp .ct2{position:absolute;top:12px;left:12px;font-size:17px;font-weight:800;padding:6px 12px;border-radius:99px;color:#fff}
+.cmp .ct1{background:var(--teal)}.cmp .ct2{background:#b8503a}
+.cmpn{margin-top:14px;font-size:17px;line-height:1.6;color:var(--ink);text-align:center}
+.cmpn mark,.lcap mark,.tnote mark,.ltab mark,.lrow mark,.wres mark{background:linear-gradient(transparent 55%,var(--mint-2) 55%);color:inherit;font-weight:800}
+.lstage{position:relative;margin-top:18px;border-radius:20px;overflow:hidden;aspect-ratio:2/3;background:#123a37;box-shadow:0 10px 30px rgba(20,63,60,.16)}
+.lstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.lstage img.on{opacity:1;animation:kb 7s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.lcap{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 16px;background:linear-gradient(transparent,rgba(13,45,42,.92));color:#fff;font-size:17px;line-height:1.55}
+.lcap b{display:block;font-size:21px;margin-bottom:4px}
+@keyframes lpop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lcap.pop{animation:lpop .45s ease}
+.lcap mark{background:none;color:#5ff2d6;font-weight:800}
+.lsteps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+.lsteps button{background:#fff;border:2px solid var(--mint-2);border-radius:12px;padding:8px 2px;font-size:15px;font-weight:700;line-height:1.25;color:var(--teal)}
+.lsteps button i{display:block;font-style:normal;font-size:19px;font-weight:800}
+.lsteps button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.tilt,.wall{position:relative;margin-top:16px;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#e6e6e3;box-shadow:0 8px 22px rgba(20,63,60,.1)}
+.tilt img,.wall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.tilt img.on,.wall img.on{opacity:1}
+.tkg{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);border-radius:14px;padding:8px 14px;color:var(--teal)}
+.tkg small{display:block;font-size:15px;font-weight:700;color:var(--grey)}
+.tkg b{font-size:54px;line-height:1;font-weight:800}
+.tkg span{font-size:19px;font-weight:800;margin-left:3px}
+.tkg.hot b{color:#c0392b}
+.tbtn{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.tbtn button{background:#fff;border:2px solid var(--mint-2);border-radius:12px;padding:9px 0;font-size:17px;font-weight:800;color:var(--teal)}
+.tbtn button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.tnote{margin-top:12px;min-height:56px;font-size:17px;line-height:1.55;text-align:center}
+.stone{margin-top:18px;border-radius:22px;overflow:hidden;background:#e6f6ef;border:2px solid var(--mint-2);text-align:center}
+.stone img{display:block;width:100%}
+.stone p{font-size:19px;line-height:1.45;padding:12px 14px 16px;font-weight:700;color:var(--teal-d)}
+.stone mark{background:none;color:var(--red);font-weight:800}
+.pcard{background:#fff;border:2px solid var(--mint-2)}
+.pcard img{display:block;width:100%;height:auto}
+.pwide .pcard{flex:0 0 780px}
+.pnote{font-size:17px;color:var(--teal-d);font-weight:700;margin-top:10px}
+.tsrc{font-size:15px;color:var(--grey);text-align:center;margin-top:6px}
+.lpic{margin-top:18px;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,63,60,.14)}
+.lrows{margin-top:14px;display:grid;gap:10px}
+.lrow{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 14px rgba(20,63,60,.08)}
+section.w .lrow{background:var(--bg)}
+.lrow i{flex:0 0 34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-style:normal;font-weight:800;font-size:17px;display:grid;place-items:center}
+.lrow b{display:block;font-size:19px;color:var(--teal);margin-bottom:3px}
+.lrow p{font-size:17px;line-height:1.55;color:var(--ink)}
+.lvs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.lvs div{border-radius:16px;padding:14px;background:var(--mint)}
+.lvs div+div{background:#fbe9e4}
+.lvs b{display:block;font-size:19px;margin-bottom:6px;color:var(--teal)}
+.lvs div+div b{color:#a6402b}
+.lvs p{font-size:17px;line-height:1.5}
+.ltabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}
+.ltabs button{background:#fff;border:2px solid var(--mint-2);border-radius:12px;padding:10px 0;font-size:17px;font-weight:800;color:var(--teal)}
+.ltabs button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.ltabs button.on.hot{background:#b8503a;border-color:#b8503a}
+.ltab{margin-top:12px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,63,60,.12)}
+.ltab img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ltab div{padding:14px 16px 16px}
+.ltab h4{font-size:21px;color:var(--teal);margin-bottom:8px}
+.ltab ul{list-style:none;display:grid;gap:7px}
+.ltab li{font-size:17px;line-height:1.5;padding-left:24px;position:relative}
+.ltab li:before{content:"";position:absolute;left:4px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.ltab.pop{animation:lpop .45s ease}
+.wall .gt{position:absolute;left:12px;top:12px;background:#b8503a;color:#fff;border-radius:999px;padding:6px 14px;font-size:17px;font-weight:800;opacity:0;transition:opacity .5s}
+.wall .gt.on{opacity:1}
+.wsw{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.wsw button{background:#fff;border:2px solid var(--mint-2);border-radius:12px;padding:10px 4px;font-size:17px;font-weight:800;color:var(--teal)}
+.wsw button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.wsw button.on.hot{background:#b8503a;border-color:#b8503a}
+.wres{margin-top:12px;font-size:17px;line-height:1.55;text-align:center;min-height:52px}
+/* framed look: each section is its own boxed card (pages with P.learn) */
+body.framed section:not(.hero){margin:14px 9px;padding:30px 12px;border-radius:26px;background:#fff;border:2px solid var(--mint-2);box-shadow:0 10px 26px rgba(20,63,60,.09)}
+body.framed section:not(.hero) .lrow{background:var(--bg)}
+body.framed .hero-img{border:7px solid #fff;outline:2px solid var(--glow);outline-offset:4px;margin-left:8px;margin-right:8px;border-radius:26px}
 </style>
 </head>
 <body>
@@ -424,7 +518,7 @@ const LP="lp/"; /* MASTER COPY lives in the AI Body Master site (trts/body). The
 const SHOP="https://tikbeli-team.vercel.app"; /* shop files: TikTok covers and creator videos keyed in HQ */
 const post=n=>LP+n.replace("{L}",ML)+".jpg";
 const plang=n=>LP+ML+"/"+n+".jpg";
-const H=(a)=>`${tr(a[0])} <em>${tr(a[1])}</em>`;
+const H=(a)=>`${tr(a[0])} <em>${tr(a[1])}</em>`.replace(/\*\*(.+?)\*\*/g,'<b class="hb">$1</b>');
 let kn=0;const K=x=>`<span class="kicker">${++kn} · ${tr(x)}</span>`;
 let VIDEOS=[];try{VIDEOS=JSON.parse(Q.get("videos")||"[]")}catch(e){}
 
@@ -437,7 +531,7 @@ const lab=q=>q.items.map(i=>tr(i[0]));
 /* ---------- build the page ---------- */
 /* [[...]] = a key number, shown big */
 const num=t=>t.replace(/\[\[(.+?)\]\]/g,'<b class="num">$1</b>');
-const rcard=(c,no)=>`<div class="cause rcard">${no?`<span class="rno">${fill(UI.reasonN,{n:no})}</span>`:""}<h4>${num(tr(c[1]))}</h4><img src="${A(c[0])}" alt="" loading="lazy"><div class="rsigns${c[2].some(s=>tr(s).includes("[["))?" one":""}">${c[2].map(s=>`<span>${num(tr(s))}</span>`).join("")}</div></div>`;
+const rcard=(c,no,lab)=>`<div class="cause rcard">${no?`<span class="rno">${lab?fill(lab,{n:no}):fill(UI.reasonN,{n:no})}</span>`:""}<h4>${num(tr(c[1]))}</h4><img src="${A(c[0])}" alt="" loading="lazy"><div class="rsigns${c[2].some(s=>tr(s).includes("[["))?" one":""}">${c[2].map(s=>`<span>${num(tr(s))}</span>`).join("")}</div></div>`;
 const cdots=`<div class="cdots"><div class="prog"><i></i></div><span class="cn"></span></div>`;
 const syms=lab(P.quiz);
 let html=`
@@ -460,8 +554,26 @@ let html=`
   <div class="meter" id="meter"><b id="mt"></b><div class="bar"><i id="mb"></i></div><div class="msg" id="mm"></div><a class="btn btn-teal wa" href="#">${BOOK}</a></div>
 </section>`;
 
-/* why care: six sayings, the page's own body part first. **words** = what staff read aloud, shown highlighted */
 const mk=t=>t.replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>");
+/* page-only story blocks (P.learn): compare, steps, tilt, list, tabs, wall, cards */
+if(P.learn)document.body.classList.add("framed");
+(P.learn||[]).forEach((b,bi)=>{const id="lb"+bi;
+html+=`<section class="${bi%2?"":"w"}"><div class="rv">${K(b.kicker)}<h2>${H(b.h).replace(/\*\*(.+?)\*\*/g,'<b class="hb">$1</b>')}</h2>${b.lead?`<p class="lead">${num(tr(b.lead))}</p>`:""}</div>`;
+if(b.type==="compare")html+=`<div class="cmp rv" id="${id}"><img src="${A(b.b)}" alt=""><div class="cmpa"><img src="${A(b.a)}" alt=""></div><span class="ct1">${tr(b.la)}</span><span class="ct2">${tr(b.lb)}</span></div><div class="wsw cmpb"><button class="on">${tr(b.la)}</button><button class="hot">${tr(b.lb)}</button></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
+if(b.type==="pics")html+=`<div class="hs cs${b.wide?" pwide":""}">${b.items.map(n=>`<div class="cause pcard"><img src="${A(n)}" alt="" loading="lazy"></div>`).join("")}</div>${cdots}${b.note?`<p class="tsrc pnote">${mk(tr(b.note))}</p>`:""}`;
+if(b.type==="steps")html+=`<div class="lstage rv" id="${id}">${b.items.map((it,i)=>`<img class="${i?"":"on"}" src="${A(it[0])}" alt="" loading="lazy">`).join("")}<div class="lcap"></div></div><div class="lsteps">${b.items.map((it,i)=>`<button class="${i?"":"on"}"><i>${i+1}</i>${tr(it[1])}</button>`).join("")}</div>`;
+if(b.type==="tilt")html+=`<div class="tilt rv" id="${id}">${b.items.map((it,i)=>`<img class="${i?"":"on"}" src="${A(it[3])}" alt="">`).join("")}<div class="tkg"><small>${tr(b.label)}</small><b>${b.items[0][1]}</b><span>${tr(b.unit)}</span></div></div>
+  <div class="tbtn">${b.items.map((it,i)=>`<button class="${i?"":"on"}">${it[0]}°</button>`).join("")}</div><p class="tnote"></p>${b.src?`<p class="tsrc">${tr(b.src)}</p>`:""}${b.stone?`<div class="stone rv"><img src="${A(b.stone[0])}" alt=""><p>${mk(tr(b.stone[1]))}</p></div>`:""}`;
+if(b.type==="list")html+=`${b.img?`<div class="lpic rv"><img src="${A(b.img)}" alt="" loading="lazy"></div>`:""}<div class="lrows">${b.items.map((it,i)=>`<div class="lrow rv"><i>${i+1}</i><div><b>${tr(it[0])}</b><p>${mk(tr(it[1]))}</p></div></div>`).join("")}</div>${b.vs?`<div class="lvs rv">${b.vs.map(v=>`<div><b>${tr(v[0])}</b><p>${tr(v[1])}</p></div>`).join("")}</div>`:""}`;
+if(b.type==="tabs")html+=`<div class="ltabs">${b.items.map((it,i)=>`<button class="${i?"":"on"}${i===b.items.length-1?" hot":""}">${tr(it[0])}</button>`).join("")}</div><div class="ltab" id="${id}"></div>`;
+if(b.type==="wall")html+=`<div class="wall rv" id="${id}">${b.res.map((r,i)=>`<img class="${i?"":"on"}" src="${A(r[2])}" alt="">`).join("")}<span class="gt">${tr(b.gap)}</span></div>
+  <div class="wsw">${b.res.map((r,i)=>`<button class="${i?"":"on"}${i?" hot":""}">${tr(r[0])}</button>`).join("")}</div><p class="wres"></p>
+  <div class="lrows">${b.steps.map((t,i)=>`<div class="lrow"><i>${i+1}</i><div><p>${mk(tr(t))}</p></div></div>`).join("")}</div>`;
+if(b.type==="cards")html+=`${b.cards?cardsHtml(b.cards,b.numLabel):""}`;
+if(b.book)html+=`<a class="btn btn-wa wa" href="#" style="margin-top:20px">${BOOK}</a>`;
+html+=`</section>`});
+
+/* why care: six sayings, the page's own body part first. **words** = what staff read aloud, shown highlighted */
 const SY=SH.sayings,syOrder=[...(P.sayFirst||[]),...SY.order.filter(k=>!(P.sayFirst||[]).includes(k))];
 html+=`<section class="w"><div class="rv">${K(SY.kicker)}<h2 class="syh">${H(SY.h)}</h2><p class="lead">${tr(SY.lead)}</p></div>
   <div class="says">${syOrder.map((k,i)=>{const s=SY.items[k];return `<div class="say${(P.sayFirst||[]).includes(k)?" own":""}"><div class="sypics"><img src="${A("say-"+k)}" alt="" loading="lazy"><img src="${A("say-"+k+"-ph")}" alt="" loading="lazy"></div><i>${tr(s[0])}</i><b>${mk(tr(s[1]))}</b><span>${mk(tr(s[2]))}</span></div>`}).join("")}</div>
@@ -508,7 +620,7 @@ if(W){
   if(W.note)html+=`<div class="pillnote">${tr(W.note)}</div>`;
 }
 const PR=SH.pairs;
-html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${H(PR.h)}</h3><p class="sublead">${tr(PR.lead)}</p>${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
+html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${H(PR.h)}</h3><p class="sublead">${tr(PR.lead)}</p>${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy">${i?"":`<i class="pt1">${tr(PR.from)}</i>`}<figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy">${i?"":`<i class="pt2">${tr(PR.to)}</i>`}<figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
 
 /* causes */
 const C=P.causes;
@@ -534,11 +646,12 @@ html+=`<section><div class="rv">${K(CP.kicker)}<h2>${H(CP.h)}</h2><p class="lead
   <div class="hs" id="vsv">${["vs","vs5"].map(v=>`<div class="vsv"><video src="${LP+ML}/${v}.mp4" poster="${LP+ML}/${v}.jpg" autoplay muted loop playsinline preload="metadata"></video></div>`).join("")}</div>
   <div class="rows rv"><div class="row head"><span></span><em>${tr(CP.head[0])}</em><b>${tr(CP.head[1])}</b></div>${CP.rows.map(r=>`<div class="row"><span>${tr(r[0])}</span><em>${tr(r[1])}</em><b>${tr(r[2])}</b></div>`).join("")}</div>
   <h3 class="sub rv">${H(RF.h)}</h3><p class="sublead">${tr(RF.lead)}</p>
-  <div class="rf" id="rf" data-s="0"><img src="${A("rf-"+ML)}" alt=""><svg viewBox="190 450 850 376" id="rfsvg" aria-hidden="true"></svg></div>
+  <div class="rf" id="rf" data-s="0"><img src="${A(ML==="zh"?"rf2-zh":"rf-"+ML)}" alt=""><svg viewBox="190 450 850 376" id="rfsvg" aria-hidden="true" preserveAspectRatio="none"></svg>${RF.layers?RF.layers.map((l,i)=>`<button class="rfh" data-i="${i}" style="top:${[11.4,42,64.4,90.4][i]}%"><span>${tr(l[0])}</span><i>+</i></button>`).join("")+`<div class="rfpop" id="rfpop">${tr(RF.layersH)}</div>`:""}</div>
   <div id="rfsteps">${RF.steps.map((s,i)=>`<button class="rfst${i?"":" on"}"><i>${i+1}</i><span>${num(tr(s))}</span></button>`).join("")}</div>
   <div class="pillnote">${tr(RF.note)}</div>
-  ${P.noSolve?"":`<h3 class="sub rv">${H(SO.h)}</h3><p class="sublead">${tr(SO.lead)}</p>
-  <div class="can" id="can">${SO.items.map((c,i)=>`<div class="${i?"":"on"}"><img src="${A("can"+(i+1))}" alt="" loading="lazy"><b>${tr(c[0])}</b><span>${tr(c[1])}</span></div>`).join("")}</div>
+  ${RF.layers?`<p class="tsrc pnote">${mk(tr(RF.layersNote))}</p>`:""}
+  ${P.noSolve?"":`<h3 class="sub rv">${H(SO.h).replace(' <em>','<br><em>').replace('<b class="hb">6</b>','<b class="hb xl">6</b>')}</h3><p class="sublead">${tr(SO.lead)}</p>
+  <div class="can" id="can">${SO.items.map((c,i)=>`<div class="${i?"":"on"}"><img src="${A("can"+(i+1))}" alt="" loading="lazy"><b>${tr(c[0]).replace(/^([\u4e00-\u9fff])/,'<i class="c1">$1</i>')}</b><span>${tr(c[1])}</span></div>`).join("")}</div>
   <div class="pillnote">${tr(SO.note)}</div>`}
 </section>`;
 
@@ -579,7 +692,7 @@ html+=`<section class="final"><div class="rv">${K(F.kicker)}<h2>${H(F.h)}</h2><p
   <div class="bkbox"><img src="${A("book-lady")}" alt="" loading="lazy"><h4>${tr(SH.start.book)}</h4><ul>${SH.start.ticks.map(t=>`<li>${tr(t)}</li>`).join("")}</ul><a class="wa" href="#">WhatsApp +60 11-3734 6793</a><small>${tr(SH.start.foot)}</small></div>
   <p class="disc">${tr(F.disc)}</p></section>`;
 
-function cardsHtml(cards){return `<div class="hs cs">${cards.map((c,i)=>rcard(c,i+1)).join("")}</div>${cdots}`}
+function cardsHtml(cards,lab){return `<div class="hs cs">${cards.map((c,i)=>rcard(c,i+1,lab)).join("")}</div>${cdots}`}
 function carousel(items){return `<div class="hs cs">${items.map(n=>typeof n==="string"?`<div class="cause"><img src="${post(n)}" alt="" loading="lazy"></div>`:rcard(n)).join("")}</div>${cdots}`}
 $("#app").innerHTML=html;
 
@@ -623,6 +736,28 @@ const meter=()=>{const n=$$(".sym.on").length;
 $("#mt").textContent=n>=3?fill(UI.warn,{n,m:M}):fill(UI.of,{n,m:M});$("#mb").style.width=n/M*100+"%";
 $("#mm").textContent=n===0?tr(UI.tapAbove):n<3?tr(UI.asking):tr(UI.found);$("#meter").classList.toggle("alert",n>=3)};
 meter();$$(".sym").forEach(b=>b.onclick=()=>{b.classList.toggle("on");meter()});
+
+/* page-only story blocks */
+(P.learn||[]).forEach((b,bi)=>{const el=$("#lb"+bi);if(!el)return;const auto=(n,f,ms)=>{let c=0;const t=setInterval(()=>{c=(c+1)%n;f(c)},ms);return ()=>clearInterval(t)};
+if(b.type==="compare"){const a=el.querySelector(".cmpa"),t1=el.querySelector(".ct1"),t2=el.querySelector(".ct2"),bt=el.nextElementSibling.querySelectorAll("button");
+  const show=i=>{a.style.opacity=i?0:1;t1.style.opacity=i?0:1;t2.style.opacity=i?1:0;bt.forEach((x,k)=>x.classList.toggle("on",k===i))};
+  show(0);const stop=auto(2,show,2600);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
+if(b.type==="steps"){const im=el.querySelectorAll("img"),bt=el.nextElementSibling.querySelectorAll("button"),cap=el.querySelector(".lcap");
+  const show=i=>{im.forEach((m,k)=>{m.classList.toggle("on",k===i)});bt.forEach((x,k)=>x.classList.toggle("on",k===i));cap.classList.remove("pop");void cap.offsetWidth;cap.classList.add("pop");cap.innerHTML=`<b>${i+1}. ${tr(b.items[i][1])}</b>${mk(tr(b.items[i][2]))}`};
+  show(0);const stop=auto(b.items.length,show,4200);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
+if(b.type==="tilt"){const im=el.querySelectorAll("img"),kg=el.querySelector(".tkg"),bt=el.nextElementSibling.querySelectorAll("button"),nt=bt[0].parentNode.nextElementSibling;let raf;
+  const show=i=>{const [d,v,t]=b.items[i];im.forEach((m,k)=>m.classList.toggle("on",k===i));bt.forEach((x,k)=>x.classList.toggle("on",k===i));kg.classList.toggle("hot",d>=30);
+    const from=+kg.querySelector("b").textContent,t0=performance.now();cancelAnimationFrame(raf);(function f(n){const q=Math.min(1,(n-t0)/800);kg.querySelector("b").textContent=Math.round(from+(v-from)*q);if(q<1)raf=requestAnimationFrame(f)})(t0);
+    nt.innerHTML=mk(tr(t))};
+  show(0);const stop=auto(b.items.length,show,2600);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
+if(b.type==="tabs"){const bt=el.previousElementSibling.querySelectorAll("button");
+  const show=i=>{const it=b.items[i];bt.forEach((x,k)=>x.classList.toggle("on",k===i));el.classList.remove("pop");void el.offsetWidth;el.classList.add("pop");
+    el.innerHTML=`${it[1]?`<img src="${A(it[1])}" alt="">`:""}<div><h4>${tr(it[2])}</h4><ul>${it[3].map(x=>`<li>${mk(tr(x))}</li>`).join("")}</ul></div>`};
+  show(0);const stop=auto(b.items.length,show,5000);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
+if(b.type==="wall"){const im=el.querySelectorAll("img"),gt=el.querySelector(".gt"),bt=el.nextElementSibling.querySelectorAll("button"),res=el.nextElementSibling.nextElementSibling;
+  const show=i=>{im.forEach((m,k)=>m.classList.toggle("on",k===i));bt.forEach((x,k)=>x.classList.toggle("on",k===i));gt.classList.toggle("on",i===1);res.innerHTML=mk(tr(b.res[i][1]))};
+  show(0);const stop=auto(2,show,3200);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
+});
 
 /* video cards: the treatment page opens the player over the whole screen, with sound */
 $$(".vc").forEach(b=>b.onclick=()=>{const u=VIDEOS[+b.dataset.i];if(EMBED)parent.postMessage({demoVideo:u},"*");else window.open(u,"_blank")});
@@ -689,6 +824,7 @@ $("#where").innerHTML=lang==="zh"?`<b>${e.key}</b>${e.where?"："+e.where+"。":
 (function(){const ring=(m,col,i)=>`<circle cx="535" cy="430" fill="none" stroke="${col}" stroke-width="7"><animate attributeName="r" values="30;${m}" dur="2.1s" begin="${i*.7}s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.1s" begin="${i*.7}s" repeatCount="indefinite"/></circle>`;
 const blood=(p,i)=>`<circle r="8" fill="#ff3b30" stroke="#fff" stroke-width="2.5"><animateMotion path="${p}" dur="3s" begin="${i}s" repeatCount="indefinite"/></circle>`;
 const V=["M190 545 C300 540 360 520 420 540 C520 560 640 530 760 530 C860 530 950 545 1040 540","M190 800 C300 770 420 770 520 790 C640 810 780 770 900 760 C950 755 1000 765 1040 770"];
+(function(){const pop=$("#rfpop"),hs=$$(".rfh");if(!pop)return;hs.forEach(h=>{h.onclick=()=>{const on=h.classList.contains("on");hs.forEach(x=>x.classList.remove("on"));if(on){pop.innerHTML=tr(RF.layersH);return}h.classList.add("on");const l=RF.layers[+h.dataset.i];pop.innerHTML=mk(tr(l[1]))}})})();
 $("#rfsvg").innerHTML=`<g class="g g0"><rect x="190" y="462" width="850" height="100" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 12"/>${[0,1,2].map(i=>ring(135,"#5ff2d6",i)).join("")}</g><g class="g g1"><rect x="190" y="645" width="850" height="176" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 12"/>${[0,1,2].map(i=>ring(390,"#ffb347",i)).join("")}</g><g class="g g2">${V.map(p=>[0,1,2].map(i=>blood(p,i)).join("")).join("")}</g>`;
 steps($$("#rfsteps .rfst"),$("#rf"))})();
 

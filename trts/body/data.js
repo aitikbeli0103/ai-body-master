@@ -67,7 +67,7 @@ window.LP_SHARED = {
   },
   compare: {
     kicker: T3("Our technology", "我们的技术", "Teknologi kami", "Teknologi kami"),
-    h: [T3("Acupuncture or", "针灸还是", "Akupunktur atau", "Akupunktur atau"), T3("needle-free?", "无针？", "tanpa jarum?", "tanpa jarum?")],
+    h: [T3("Acupuncture or", "**针灸**还是", "Akupunktur atau", "Akupunktur atau"), T3("needle-free?", "**无针**？", "tanpa jarum?", "tanpa jarum?")],
     lead: T3("Same pathways. A gentler way.", "相同的经络通道，更温和的方式。", "Laluan tenaga yang sama. Cara lebih lembut.", "Jalur meridian yang sama. Cara yang lebih lembut."),
     head: [T3("Acupuncture", "针灸", "Akupunktur", "Akupunktur"), T3("Needle-free probe", "无针经络探头", "Prob tanpa jarum", "Probe tanpa jarum")],
     rows: [
@@ -87,16 +87,24 @@ window.LP_SHARED = {
       T3("[[Blood flows better]] and the body relaxes.", "帮助[[血液循环]]，让身体放松。", "[[Melancarkan peredaran darah]], membantu tubuh lebih relaks.", "[[Aliran darah lebih lancar]], tubuh pun rileks."),
     ],
     note: T3("Gentle, warm, no needles.", "温和、温热、无针。", "Lembut, hangat, tanpa jarum.", "Lembut, hangat, tanpa jarum."),
+    layersH: T3("", "点右边的名字，看探头能到哪一层。", "", ""),
+    layers: [
+      [T3("", "皮肤", "", ""), T3("", "表面暖暖的，皮肤放松。", "", "")],
+      [T3("", "脂肪", "", ""), T3("", "RF 深热作用在脂肪层，**配合饮食和运动**，帮助体态更紧致、体重更好管理。", "", "")],
+      [T3("", "筋膜", "", ""), T3("", "颈后是督脉、膀胱经、胆经经过的地方，大约在**筋膜**这一层。脉冲沿着通道走。", "", "")],
+      [T3("", "肌肉", "", ""), T3("", "年纪越大，**肌肉流失**。AI 师傅帮**肌肉做运动**，像去**健身**。", "", "")],
+    ],
+    layersNote: T3("", "没时间运动的人，也能让身体动一动。有在做物理治疗或针灸，请**照常去**，配合一起做，更好。", "", ""),
   },
   solve: {
-    h: [T3("AI TikBeli", "AI TikBeli", "AI TikBeli", "AI TikBeli"), T3("can help.", "帮你解决。", "bantu atasi.", "siap membantu.")],
-    lead: T3("Six body troubles. One assessment finds why.", "6 大身体困扰，一次评估找出原因。", "Enam masalah badan. Satu penilaian cari puncanya.", "Enam keluhan tubuh. Satu asesmen menemukan penyebabnya."),
+    h: [T3("AI Body Master", "AI Body Master", "AI Body Master", "AI Body Master"), T3("can help.", "帮你解决**6**大身体**困扰**。", "bantu atasi.", "siap membantu.")],
+    lead: T3("Six body troubles. One assessment finds why.", "一次评估，找出原因。", "Enam masalah badan. Satu penilaian cari puncanya.", "Enam keluhan tubuh. Satu asesmen menemukan penyebabnya."),
     items: [
       [T3("Soreness", "酸痛", "Sengal", "Pegal"), T3("Ease strain.", "舒缓劳损。", "Redakan ketegangan.", "Meredakan otot tegang.")],
       [T3("Numbness", "麻痹", "Kebas", "Kebas"), T3("Free the nerve pathways.", "神经疏通。", "Lancarkan laluan saraf.", "Melancarkan jalur saraf.")],
       [T3("Bloating", "胀气", "Kembung", "Kembung"), T3("Reduce puffiness.", "消水肿。", "Kurangkan bengkak.", "Mengurangi bengkak.")],
       [T3("Pain", "疼痛", "Sakit", "Nyeri"), T3("Soothe the pain.", "止痛舒缓。", "Legakan rasa sakit.", "Meredakan rasa nyeri.")],
-      [T3("Blockage", "淤堵", "Tersumbat", "Sumbatan"), T3("Clear the circulation.", "疏通循环。", "Lancarkan peredaran.", "Melancarkan sirkulasi.")],
+      [T3("Blockage", "堵塞", "Tersumbat", "Sumbatan"), T3("Clear the circulation.", "疏通循环。", "Lancarkan peredaran.", "Melancarkan sirkulasi.")],
       [T3("Tightness", "紧绷", "Tegang", "Tegang"), T3("Relax fascia and muscles.", "放松筋膜、松解肌肉。", "Lembutkan fasia dan otot.", "Merilekskan fascia dan otot.")],
     ],
     note: T3("Assessment first, then your own care plan.", "先评估，再定制你的养护方案。", "Penilaian dahulu, kemudian pelan penjagaan anda.", "Asesmen dulu, lalu rencana yang dibuat khusus untuk Anda."),
@@ -108,7 +116,7 @@ window.LP_SHARED = {
   },
   pairs: {
     h: [T3("Hurts here,", "不只是这里痛，", "Sakit di sini,", "Sakitnya di sini,"), T3("starts there.", "根源在更深处。", "puncanya lebih dalam.", "sumbernya di tempat lain.")],
-    lead: T3("Your body is connected.", "身体是相连的。", "Badan anda saling berkaitan.", "Tubuh Anda saling terhubung."),
+    lead: T3("Your body is connected.", "不是头痛医头，是用一套方法找出根源。", "Badan anda saling berkaitan.", "Tubuh Anda saling terhubung."),
     from: T3("Hurts here", "这里痛", "Sakit di sini", "Sakit di sini"), to: T3("Often starts here", "常从这里开始", "Sering bermula di sini", "Sering berawal dari sini"),
     items: [
       [T3("Headache", "头痛", "Sakit kepala", "Sakit kepala"), T3("Blocked neck & shoulders", "颈肩紧绷堵塞", "Leher & bahu tegang dan tersumbat", "Leher & bahu tersumbat")],
@@ -316,25 +324,56 @@ window.LP_PAGES = {
 
   /* ------------------------------ NECK HUMP 富贵包 (Chinese draft 2026-12-16, en/ms after owner approves) ------------------------------ */
   "neck-hump": {
-    neckAge: true,
     langs: ["zh"],
     sayFirst: ["neck"],
     wa: "Hi TikBeli, I have a neck hump. I'd like to book the AI Body Master 1st Trial RM{p} ({l}) with a free assessment.",
     pill: T3("AI Body Master · Neck Hump", "AI Body Master · 富贵包"),
-    hero: { h: [T3("", "脖子后面"), T3("", "鼓起一个包？")], p: T3("", "富贵包不是富贵，是颈部在喊救命。先评估，找出它从哪里来。"), img: "hero-nh", vid: "hero-nh-story-zh" },
+    hero: { h: [T3("", "一个富贵包，"), T3("", "背影老十岁。")], p: T3("", "脸保养得再好，背影一看就显老。你的背，还是少女背吗？"), img: "hero-nh", vid: "hero-nh-story-zh" },
     quiz: { h: [T3("", "你的脖子"), T3("", "是这样吗？")], lead: T3("", "[[30岁]]以后很常见，大多数人都忽视它。点选你所有的感受。"),
-      items: [[T3("", "颈后鼓起一个包"),"hssym6"],[T3("", "脖子变短变粗"),"nhsym1"],[T3("", "头总往前伸"),"nhsym2"],[T3("", "圆肩驼背"),"nhsym3"],[T3("", "脖子总是酸痛"),"hssym5"],[T3("", "头重头晕"),"hssym4"]] },
-    extra: { kicker: T3("", "对你的影响"), h: [T3("", "别把它"), T3("", "当成肥肉。")], items: [
-      ["hero-nh-anim", T3("", "[[富贵包]]是怎么来的？"), [T3("", "长期低头看手机、久坐办公，头往前伸"), T3("", "颈后脂肪和僵硬慢慢堆积"), T3("", "越堆越大，越来越难消")]],
-      ["hsx1", T3("", "颈部经络受阻，[[脸部]]也会受影响。"), [T3("", "老化、松弛、色斑、肤色暗沉"), T3("", "流到脸部的血液减少"), T3("", "抬手困难、颈部僵硬、咔咔声")]],
-      ["hsx6", T3("", "[[血液循环]]不好时"), [T3("", "细小血管收紧"), T3("", "流到大脑的血液变少"), T3("", "过度劳累时，第一个信号就是颈肩痛。")]],
-      ["hsx7", T3("", "身体从[[颈部]]开始老化。忽视太久："), [T3("", "先是僵硬不适"), T3("", "接着酸痛、头重头晕")]],
-      ["hsx8", T3("", "[[颈后肿块]]可能和这些有关。别忽视它。"), [T3("", "皮质醇过高"), T3("", "肥胖"), T3("", "长期使用类固醇药物"), T3("", "有这些情况，请先看医生。")]],
+      items: [[T3("", "颈后鼓起一个包"),"nhq6"],[T3("", "脖子变短变粗"),"nhsym1"],[T3("", "头总往前伸"),"nhsym2"],[T3("", "圆肩驼背"),"nhsym3"],[T3("", "脖子总是酸痛"),"nhq5"],[T3("", "头重头晕"),"nhq4"]] },
+    learn: [
+      { type: "compare", kicker: T3("", "背影会出卖年龄"), h: [T3("", "同样 50 岁，"), T3("", "背影差**十岁**。")], lead: T3("", "有人是少女背，人人羡慕；有人有了富贵包，背影一下显老。点一点看看。"),
+        a: "nhbeauty", b: "nhold", la: T3("", "少女背"), lb: T3("", "富贵包"), note: T3("", "别人看你，**先看到的常常是背影**。脖子一短、背一圆，整个人就老了。") },
+      { type: "pics", kicker: T3("", "富贵包在哪里"), h: [T3("", "先看清楚，"), T3("", "它长在**哪里**。")], lead: T3("", "左右滑动，从侧面、背面、正面看它的位置。"), items: ["nhpa"], wide: true, note: T3("", "位置：第 7 颈椎到第 1 胸椎处。") },
+      { type: "pics", kicker: T3("", "是富贵包，还是驼背？"), h: [T3("", "两个很像，"), T3("", "其实不一样。")], lead: T3("", "左右滑动，对比看看。"), items: ["nhpe1","nhpe2"], note: T3("", "两种情况**常常一起出现**。包摸起来很硬、会痛，或一直变大，请**先看医生**。分不清，也可以让我们帮你做一次颈肩评估。") },
+      { type: "pics", kicker: T3("", "富贵包的成因"), h: [T3("", "三个常见原因，"), T3("", "**每天**都在发生。")], lead: T3("", "左右滑动，一个一个看。"), items: ["nhpc1","nhpc2","nhpc3"] },
+      { type: "steps", kicker: T3("", "富贵包怎么来的"), h: [T3("", "富贵包，"), T3("", "是每天**低头**养出来的。")], lead: T3("", "不是一天长的。点数字，看它一步步怎么来。"), items: [
+        ["nhs1", T3("", "正常"), T3("", "头摆正，耳朵和肩膀在一条线上。颈后**平平顺顺**，这就是少女背。")], ["nhs2", T3("", "低头"), T3("", "看手机、看电脑，头越伸越前。头每往前一点，颈后就**多扛一份重量**。")], ["nhs3", T3("", "绷紧"), T3("", "颈肩肌肉整天拉紧，肩膀往前扣，**背慢慢变圆**。")], ["nhs4", T3("", "堆积"), T3("", "颈椎和胸椎交界的地方受力最大，**筋膜变厚，脂肪往这里堆**。")], ["nhs5", T3("", "鼓包"), T3("", "久了鼓成一个包：**脖子变短、背影显老、颈肩僵硬**。")] ] },
+      { type: "tilt", kicker: T3("", "低头的代价"), h: [T3("", "头越**低**，"), T3("", "脖子扛越**重**。")], lead: T3("", "头本身大约 [[5 公斤]]。一低头，颈椎要扛的重量翻好几倍。"), label: T3("", "颈椎要扛"), unit: T3("", "公斤"),
+        items: [[0, 5, T3("", "头摆正：只扛头本身的重量。"), "nhtilt0"], [30, 18, T3("", "低头看手机：**约 18 公斤**，差不多是**头本身的 3 倍多**。"), "nhtilt30b"], [60, 27, T3("", "头整个垂下去：**约 27 公斤**，差不多挂着**一个 8 岁小孩**。"), "nhtilt60b"]], src: T3("", "数字参考：Hansraj 2014 颈椎受力研究"), stone: ["nhstone3", T3("", "颈椎要扛 **27 公斤**，就像背着一块**大石头**低头滑手机。")] },
+      { type: "list", kicker: T3("", "包里面是什么"), h: [T3("", "富贵包，"), T3("", "不只是一块肥肉。")], lead: T3("", "很多人以为瘦下来就会消。其实它通常是三样东西叠在一起："), img: "nhlayers",
+        items: [[T3("", "骨头往后顶"), T3("", "长期低头，颈椎和胸椎交界的地方**慢慢往后凸**。")], [T3("", "筋膜变厚变硬"), T3("", "颈后肌肉、筋膜整天绷着，**越来越厚，越来越硬**。")], [T3("", "脂肪越堆越多"), T3("", "受力最大的地方，**脂肪最容易堆**，包就越来越鼓。")]],
+        vs: [[T3("", "软软的包"), T3("", "摸起来软，多是筋膜和脂肪。**越早照顾越好**。")], [T3("", "硬硬的包"), T3("", "摸起来硬，骨头已经往后顶，**要花更长时间**。")]] },
+      { type: "tabs", kicker: T3("", "3 个阶段"), h: [T3("", "你的富贵包，"), T3("", "到哪一步了？")], lead: T3("", "点一点，看看你在哪个阶段。"), items: [
+        [T3("", "早期"), "nhst1", T3("", "颈后微微鼓起"), [T3("", "低头时，颈后才看得到一个**小包**"), T3("", "脖子容易僵，转头会**咔咔响**"), T3("", "拍侧面照，背开始有点圆")]],
+        [T3("", "中期"), "nhst2", T3("", "包已经看得出来"), [T3("", "不低头也看得到包，**衣领被顶起来**"), T3("", "颈肩**天天酸痛**，后脑勺紧紧的"), T3("", "手臂有时会**发麻**")]],
+        [T3("", "后期"), "nhst3", T3("", "整个背影显老"), [T3("", "**头前伸、圆肩驼背**，背影老十岁"), T3("", "常常**头重、头晕**，睡不好"), T3("", "**头不能往后仰**，转头也困难")]] ], book: true },
+      { type: "pics", kicker: T3("", "它会带来什么"), h: [T3("", "不只是难看，"), T3("", "还会拖累日常。")], lead: T3("", "左右滑动，看看常见的 6 个影响。"), items: ["nhpb1","nhpb2","nhpb3","nhpb4","nhpb5","nhpb6"], note: T3("", "富贵包不只是难看，常是颈肩在提醒你：**已经累了很久**。包越大，受力越久，酸痛、头晕、手麻也越容易跟着来。别忽视，**早点评估**。包硬、会痛、一直变大，请先看医生。") },
+      { type: "wall", kicker: T3("", "10 秒自测"), h: [T3("", "靠墙站一站，"), T3("", "马上知道。")], lead: T3("", "不用去哪里，现在就可以试。"), gap: T3("", "贴不到墙"),
+        steps: [T3("", "脚跟、屁股、肩膀**贴着墙**站直"), T3("", "眼睛平视前方，不要抬下巴"), T3("", "看看**后脑勺能不能轻松贴到墙**")],
+        res: [[T3("", "后脑勺贴得到"), T3("", "很好！继续保持，这就是**少女背**的样子。"), "nhwallok"], [T3("", "后脑勺贴不到"), T3("", "头已经往前伸了。就算还没看到包，**也该开始照顾颈肩了**。"), "nhwallbad"]] },
+      { type: "pics", kicker: T3("", "日常养护建议"), h: [T3("", "6 个小习惯，"), T3("", "现在就能开始。")], lead: T3("", "左右滑动，一条一条看。"), items: ["nhpd1","nhpd2","nhpd3","nhpd4","nhpd5","nhpd6"] },
+      { type: "cards", numLabel: T3("", "习惯 {n}"), kicker: T3("", "美人背的 6 个习惯"), h: [T3("", "每天做一点，"), T3("", "背影更年轻。")], lead: T3("", "没事的时候保养，才叫保养。"), book: true, cards: [
+        ["feel-photo", T3("", "来店里做，至少 [[1 小时]]"), [T3("", "AI Body Master"), T3("", "先评估颈肩"), T3("", "再慢慢放松")]],
+        ["nhh5", T3("", "在家做，每次至少 [[30 分钟]]"), [T3("", "一周 3 到 5 次"), T3("", "看电视、用电脑时一起做"), T3("", "绑着，轻松做就好")]],
+        ["nhh1", T3("", "手机举到[[眼睛高]]"), [T3("", "不低头"), T3("", "手肘靠身"), T3("", "少滑一点")]],
+        ["nhh2", T3("", "每 30 分钟[[抬头]]"), [T3("", "下巴内收"), T3("", "头往后靠"), T3("", "肩膀打开")]],
+        ["nhh3", T3("", "枕头别[[太高]]"), [T3("", "托住颈部"), T3("", "仰睡更好"), T3("", "别叠两个")]],
+        ["nhh4", T3("", "靠墙站[[3 分钟]]"), [T3("", "后脑贴墙"), T3("", "肩膀贴墙"), T3("", "手臂像招财猫")]] ] },
+    ],
+    extra: { kicker: T3("", "对你的影响"), h: [T3("", "不只显老，"), T3("", "脸和身体都受影响。")], items: [
+      ["nhx1", T3("", "颈部经络受阻，[[脸部]]也会受影响。"), [T3("", "老化、松弛、色斑、肤色暗沉"), T3("", "流到脸部的血液减少"), T3("", "抬手困难、颈部僵硬、咔咔声")]],
+      ["nhx8", T3("", "[[颈后肿块]]可能和这些有关。别忽视它。"), [T3("", "皮质醇过高"), T3("", "肥胖"), T3("", "长期使用类固醇药物"), T3("", "有这些情况，请先看医生。")]],
     ] },
     why: { h: [T3("", "富贵包背后，"), T3("", "是颈肩经络堵塞。")], img: "why-hs", iw: 913, ih: 364,
       steps: [T3("", "经络堵塞"), T3("", "血流变慢"), T3("", "颈后僵硬、堆积，慢慢鼓成一个包")], note: T3("", "打通经络，身体才能再次通畅。"),
       blocks: [[506, 27]], paths: ["M506 10 L506 360", "M506 40 C400 120 250 150 120 210", "M506 40 C620 120 760 150 880 210"] },
-    causes: { h: [T3("", "5 个常见"), T3("", "原因。")], cards: BACK_CAUSES },
+    causes: { h: [T3("", "富贵包的 5 个"), T3("", "常见原因。")], cards: [
+      ["nhsym2", T3("", "[[长期低头]]"), [T3("", "滑手机"), T3("", "追剧"), T3("", "低头工作")]],
+      ["nhsym3", T3("", "[[含胸驼背]]"), [T3("", "圆肩"), T3("", "背变厚"), T3("", "肩往前扣")]],
+      ["nhc4", T3("", "[[久坐不动]]"), [T3("", "坐一整天"), T3("", "很少起身"), T3("", "颈肩僵硬")]],
+      ["nhc5", T3("", "[[躺着滑手机]]"), [T3("", "枕头垫太高"), T3("", "脖子整晚弯"), T3("", "醒来脖子硬")]],
+      ["nhq6", T3("", "[[过了 30 岁]]"), [T3("", "代谢变慢"), T3("", "脂肪易堆"), T3("", "女性更明显")]] ] },
     points: { h: [T3("", "富贵包"), T3("", "相关部位。")], img: "pts-hs", narrow: true,
       items: {
         [JSON.stringify(T3("Fengchi","风池","Fengchi","Fengchi"))]: [[38.6,20.8],[63.8,20.8],T3("below the skull, both sides", "颅骨下方两侧", "di bawah tengkorak, kedua-dua sisi", "di bawah tengkorak, kedua sisi")],
