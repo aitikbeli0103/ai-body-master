@@ -115,7 +115,7 @@ window.LP_SHARED = {
     tabs: [T3("Assessment", "评估", "Penilaian", "Asesmen"), T3("Your plan", "你的计划", "Pelan anda", "Rencana Anda"), T3("How it feels", "护理感受", "Rasa sesi", "Rasanya seperti apa")],
   },
   pairs: {
-    h: [T3("Hurts here,", "头痛医头，脚痛医脚", "Sakit di sini,", "Sakitnya di sini,"), T3("starts there.", "", "puncanya lebih dalam.", "sumbernya di tempat lain.")],
+    h: [T3("Hurts here,", "头痛医头，脚痛医脚", "Sakit di sini,", "Sakitnya di sini,"), T3("starts there.", "这个想法是错的", "puncanya lebih dalam.", "sumbernya di tempat lain.")],
     lead: T3("Your body is connected.", "", "Badan anda saling berkaitan.", "Tubuh Anda saling terhubung."),
     from: T3("Hurts here", "痛", "Sakit di sini", "Sakit di sini"), to: T3("Often starts here", "根源", "Sering bermula di sini", "Sering berawal dari sini"),
     items: [

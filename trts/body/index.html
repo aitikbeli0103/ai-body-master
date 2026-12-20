@@ -323,6 +323,7 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .pairsbox .sublead{color:#dff1ec;font-weight:700}
 .pairsbox{position:relative}
 .pairsbox .wrong{display:block;text-align:center;padding:0 40px}
+.pairsbox .wnote{display:block;margin-top:8px;font-size:1.05em;font-weight:800;color:#ff8a80;letter-spacing:.5px}
 .pairsbox .wrong .wt{display:block;font-size:1.3em;line-height:1.25}
 .pairsbox .xmark{position:absolute;top:-24px;right:-8px;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#e0504a;color:#fff;font-size:44px;font-weight:800;line-height:1;box-shadow:0 0 0 5px rgba(255,255,255,.9),0 8px 20px rgba(0,0,0,.35);animation:xpop 2.6s ease-in-out infinite}
 @keyframes xpop{0%{transform:scale(.2) rotate(-25deg);opacity:0}12%{transform:scale(1.25) rotate(6deg);opacity:1}22%{transform:scale(1) rotate(0)}85%{transform:scale(1)}100%{transform:scale(1)}}
@@ -506,6 +507,8 @@ section.w .lrow{background:var(--bg)}
 /* framed look: each section is its own boxed card (pages with P.learn) */
 body.framed section:not(.hero){margin:14px 9px;padding:30px 12px;border-radius:26px;background:#fff;border:2px solid var(--mint-2);box-shadow:0 10px 26px rgba(20,63,60,.09)}
 body.framed section:not(.hero) .lrow{background:var(--bg)}
+body.framed section.ringsec{background:radial-gradient(110% 70% at 50% 42%,#1d5f5a 0%,#0e3432 58%,#081f1e 100%);border-color:#0e3432}
+body.framed section.final{background:linear-gradient(180deg,var(--bg),#e3efeb)}
 body.framed .hero-img{border:7px solid #fff;outline:2px solid var(--glow);outline-offset:4px;margin-left:8px;margin-right:8px;border-radius:26px}
 </style>
 </head>
@@ -631,7 +634,7 @@ if(W){
   if(W.note)html+=`<div class="pillnote">${tr(W.note)}</div>`;
 }
 const PR=SH.pairs;
-html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${lang==="zh"?`<span class="wrong"><b class="xmark">✕</b><span class="wt">${tr(PR.h[0]).split("，").join("<br>")}</span></span>`:H(PR.h)}</h3>${lang==="zh"?"":`<p class="sublead">${tr(PR.lead)}</p>`}${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
+html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${lang==="zh"?`<span class="wrong"><b class="xmark">✕</b><span class="wt">${tr(PR.h[0]).split("，").join("<br>")}</span></span><span class="wnote">${tr(PR.h[1])}</span>`:H(PR.h)}</h3>${lang==="zh"?"":`<p class="sublead">${tr(PR.lead)}</p>`}${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
 
 /* causes */
 const C=P.causes;
