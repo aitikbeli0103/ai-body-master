@@ -154,7 +154,7 @@ window.LP_SHARED = {
   },
   areas: {
     kicker: T3("Your whole body", "你的全身", "Seluruh badan anda", "Seluruh tubuh Anda"),
-    h: [T3("6 areas,", "6大调理部位，", "6 bahagian utama,", "6 area,"), T3("one plan.", "一套专属计划。", "satu pelan lengkap.", "satu rencana.")],
+    h: [T3("6 areas,", "**6大**__调理部位__", "6 bahagian utama,", "6 area,"), T3("one plan.", "一套专属计划。", "satu pelan lengkap.", "satu rencana.")],
     lead: T3("We work on what your body needs. Tap an area.", "我们专注于你身体真正的需要。点一点看看。", "Kami fokus pada keperluan sebenar tubuh anda. Ketik satu bahagian.", "Kami fokus pada yang benar-benar dibutuhkan tubuh Anda. Ketuk satu area."),
     items: [
       [T3("Face", "脸部", "Wajah", "Wajah"), T3("Face", "脸部", "Wajah", "Wajah"), T3("Lifted, brighter skin.", "提拉紧致，肤色更亮。", "Mengangkat dan menegangkan, kulit lebih berseri.", "Kulit lebih kencang dan cerah.")],

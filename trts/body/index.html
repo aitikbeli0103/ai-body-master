@@ -226,6 +226,9 @@ h3.sub{font-size:23px;line-height:1.18;font-weight:800;color:var(--teal);letter-
 .ringsec{background:radial-gradient(110% 70% at 50% 42%,#1d5f5a 0%,#0e3432 58%,#081f1e 100%)}
 .ringsec h2{color:#fff}
 .ringsec h2 em{color:var(--glow);background:none}
+.ringsec h2 .hb{font-size:2.1em;line-height:1;vertical-align:-.08em}
+.ringsec h2 .sm{font-size:.85em}
+.ringsec h2 em{display:block;font-size:.68em;margin-top:8px}
 .ringsec .kicker{background:rgba(95,242,214,.16);color:var(--glow)}
 .ringsec .lead,.ringsec .hint{color:#cfe4df}
 .ringbox{position:relative;width:min(372px,100%);aspect-ratio:1;margin:18px auto 0}
@@ -322,6 +325,7 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .pairsbox .sub{color:#fff}.pairsbox .sub em{color:#ffd27a}
 .pairsbox .sublead{color:#dff1ec;font-weight:700}
 .pairsbox{position:relative}
+.wavepic{display:block;width:100%;margin-top:16px;border-radius:20px;box-shadow:0 10px 26px rgba(20,63,60,.12)}
 .pairsbox .wrong{display:block;text-align:center;padding:0 40px}
 .pairsbox .wnote{display:block;margin-top:6px;font-size:17px;font-weight:700;color:#ffb3ab;letter-spacing:0}
 .pairsbox .wrong .wt{display:block;font-size:1.3em;line-height:1.25}
@@ -646,7 +650,7 @@ html+=`<section class="${P.extra?"w":""}"><div class="rv">${K(UI.causes)}<h2>${H
 const AR=SH.areas;
 const RING=P.ring?{kicker:P.ring.kicker,h:P.ring.h,lead:P.ring.lead,items:P.ring.items.map(r=>({l:r[0].map(tr),t:r[0].map(tr).join(lang==="zh"?"":" "),d:tr(r[1]),img:r[2]}))}
   :{kicker:AR.kicker,h:AR.h,lead:AR.lead,ask:true,items:AR.items.map((a,i)=>{const t=tr(a[1]),w=t.split(" ");return {l:w.length>2?[w.slice(0,2).join(" "),w.slice(2).join(" ")]:w.length==2?w:[t],t,d:tr(a[2]),img:"area"+(i+1)}})};
-html+=`<section class="ringsec"><div class="rv">${K(RING.kicker)}<h2>${H(RING.h)}</h2><p class="lead">${tr(RING.lead)}</p></div>
+html+=`<section class="ringsec"><div class="rv">${K(RING.kicker)}<h2>${H(RING.h).replace(/__(.+?)__/g,'<span class="sm">$1</span>')}</h2><p class="lead">${tr(RING.lead)}</p></div>
   <div class="ringbox" id="ring"><svg viewBox="-12 -12 424 424" id="ringsvg" role="group"></svg><div class="center" id="rc"></div></div>
   <div class="bencap" id="bencap"></div><p class="hint">${tr(UI.tapBen)}</p></section>`;
 
@@ -659,6 +663,7 @@ const CP=SH.compare,RF=SH.rf,SO=SH.solve;
 html+=`<section><div class="rv">${K(CP.kicker)}<h2>${H(CP.h)}</h2><p class="lead">${tr(CP.lead)}</p></div>
   <div class="hs" id="vsv">${["vs","vs5"].map(v=>`<div class="vsv"><video src="${LP+ML}/${v}.mp4" poster="${LP+ML}/${v}.jpg" autoplay muted loop playsinline preload="metadata"></video></div>`).join("")}</div>
   <div class="rows rv"><div class="row head"><span></span><em>${tr(CP.head[0])}</em><b>${tr(CP.head[1])}</b></div>${CP.rows.map(r=>`<div class="row"><span>${tr(r[0])}</span><em>${tr(r[1])}</em><b>${tr(r[2])}</b></div>`).join("")}</div>
+  ${lang==="zh"?`<img class="wavepic" src="${A("nhwaves")}" alt="" loading="lazy">`:""}
   <h3 class="sub rv">${H(RF.h)}</h3><p class="sublead">${tr(RF.lead)}</p>
   <div class="rf" id="rf" data-s="0"><img src="${A(ML==="zh"?"rf2-zh":"rf-"+ML)}" alt=""><svg viewBox="190 450 850 376" id="rfsvg" aria-hidden="true" preserveAspectRatio="none"></svg>${RF.layers?RF.layers.map((l,i)=>`<button class="rfh" data-i="${i}" style="top:${[11.4,42,64.4,90.4][i]}%"><span>${tr(l[0])}</span><i>+</i></button>`).join("")+`<div class="rfpop" id="rfpop">${tr(RF.layersH)}</div>`:""}</div>
   <div id="rfsteps">${RF.steps.map((s,i)=>`<button class="rfst${i?"":" on"}"><i>${i+1}</i><span>${num(tr(s))}</span></button>`).join("")}</div>
