@@ -332,8 +332,8 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .pairrow{display:grid;grid-template-columns:1fr 22px 1fr;gap:4px;align-items:center;margin-top:12px}
 .pairrow figure{position:relative;margin:0}
 .pairrow img{width:100%;aspect-ratio:442/274;object-fit:cover;border-radius:12px}
-.pairrow i{position:absolute;left:2%;top:4%;width:44%;height:22%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:17px;font-weight:800;color:#fff;border-radius:999px;background:#e8666b;white-space:nowrap}
-.pairrow i.pt2{left:3%;width:60%;height:21%;background:#136259}
+.pairrow i{position:absolute;left:0;top:0;display:block;font-style:normal;font-size:17px;font-weight:800;line-height:1;color:#fff;padding:6px 11px;border-radius:12px 0 12px 0;background:#e8666b;white-space:nowrap}
+.pairrow i.pt2{background:#136259}
 .pairrow figcaption{text-align:center;font-size:15px;font-weight:700;line-height:1.25;margin-top:5px;min-height:30px}
 .parr{text-align:center;color:var(--teal);font-weight:800;font-size:18px;margin-top:-30px}
 .tabp{display:none;margin-top:14px}
@@ -634,7 +634,7 @@ if(W){
   if(W.note)html+=`<div class="pillnote">${tr(W.note)}</div>`;
 }
 const PR=SH.pairs;
-html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${lang==="zh"?`<span class="wrong"><b class="xmark">✕</b><span class="wt">${tr(PR.h[0]).split("，").join("<br>")}</span></span><span class="wnote">${tr(PR.h[1])}</span>`:H(PR.h)}</h3>${lang==="zh"?"":`<p class="sublead">${tr(PR.lead)}</p>`}${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
+html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${lang==="zh"?`<span class="wrong"><b class="xmark">✕</b><span class="wt">${tr(PR.h[0]).split("，").join("<br>")}</span></span><span class="wnote">${tr(PR.h[1])}</span>`:H(PR.h)}</h3>${lang==="zh"?"":`<p class="sublead">${tr(PR.lead)}</p>`}${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"ac")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"bc")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
 
 /* causes */
 const C=P.causes;
