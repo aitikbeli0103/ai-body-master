@@ -325,6 +325,11 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .pairsbox .sub{color:#fff}.pairsbox .sub em{color:#ffd27a}
 .pairsbox .sublead{color:#dff1ec;font-weight:700}
 .pairsbox{position:relative}
+.one{position:relative;margin-top:14px}
+.one img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.one span{position:absolute;bottom:12px;font-size:17px;font-weight:800;color:#fff;padding:7px 9px;border-radius:14px}
+.one .ok{left:10px;background:rgba(19,98,89,.92)}
+.one .bad{right:10px;background:rgba(214,84,78,.94)}
 .sbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .sbs figure{margin:0;position:relative}
 .sbs img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
@@ -583,7 +588,8 @@ const mk=t=>t.replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>");
 if(P.learn)document.body.classList.add("framed");
 (P.learn||[]).forEach((b,bi)=>{const id="lb"+bi;
 html+=`<section data-lb="${bi}" class="${bi%2?"":"w"}"><div class="rv">${K(b.kicker)}<h2>${H(b.h).replace(/\*\*(.+?)\*\*/g,'<b class="hb">$1</b>')}</h2>${b.lead?`<p class="lead">${num(tr(b.lead))}</p>`:""}</div>`;
-if(b.type==="compare"&&b.side)html+=`<div class="sbs rv"><figure><img src="${A(b.a)}" alt="" loading="lazy"><figcaption class="ok">${tr(b.la)}</figcaption></figure><figure><img src="${A(b.b)}" alt="" loading="lazy"><figcaption class="bad">${tr(b.lb)}</figcaption></figure></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
+if(b.type==="compare"&&b.one)html+=`<div class="one rv"><img src="${A(b.one)}" alt="" loading="lazy"><span class="ok">${tr(b.la)}</span><span class="bad">${tr(b.lb)}</span></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
+else if(b.type==="compare"&&b.side)html+=`<div class="sbs rv"><figure><img src="${A(b.a)}" alt="" loading="lazy"><figcaption class="ok">${tr(b.la)}</figcaption></figure><figure><img src="${A(b.b)}" alt="" loading="lazy"><figcaption class="bad">${tr(b.lb)}</figcaption></figure></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 else if(b.type==="compare")html+=`<div class="cmp rv" id="${id}"><img src="${A(b.b)}" alt=""><div class="cmpa"><img src="${A(b.a)}" alt=""></div><span class="ct1">${tr(b.la)}</span><span class="ct2">${tr(b.lb)}</span></div><div class="wsw cmpb"><button class="on">${tr(b.la)}</button><button class="hot">${tr(b.lb)}</button></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 if(b.type==="pics")html+=`<div class="hs cs${b.wide?" pwide":""}">${b.items.map(n=>`<div class="cause pcard"><img src="${A(n)}" alt="" loading="lazy"></div>`).join("")}</div>${cdots}${b.note?`<p class="tsrc pnote">${mk(tr(b.note))}</p>`:""}`;
 if(b.type==="steps")html+=`<div class="lstage rv" id="${id}">${b.items.map((it,i)=>`<img class="${i?"":"on"}" src="${A(it[0])}" alt="" loading="lazy">`).join("")}<div class="lcap"></div></div><div class="lsteps">${b.items.map((it,i)=>`<button class="${i?"":"on"}"><i>${i+1}</i>${tr(it[1])}</button>`).join("")}</div>`;
@@ -769,7 +775,7 @@ meter();$$(".sym").forEach(b=>b.onclick=()=>{b.classList.toggle("on");meter()});
 
 /* page-only story blocks */
 (P.learn||[]).forEach((b,bi)=>{const el=$("#lb"+bi);if(!el)return;const auto=(n,f,ms)=>{let c=0;const t=setInterval(()=>{c=(c+1)%n;f(c)},ms);return ()=>clearInterval(t)};
-if(b.type==="compare"&&!b.side){const a=el.querySelector(".cmpa"),t1=el.querySelector(".ct1"),t2=el.querySelector(".ct2"),bt=el.nextElementSibling.querySelectorAll("button");
+if(b.type==="compare"&&!b.side&&!b.one){const a=el.querySelector(".cmpa"),t1=el.querySelector(".ct1"),t2=el.querySelector(".ct2"),bt=el.nextElementSibling.querySelectorAll("button");
   const show=i=>{a.style.opacity=i?0:1;t1.style.opacity=i?0:1;t2.style.opacity=i?1:0;bt.forEach((x,k)=>x.classList.toggle("on",k===i))};
   show(0);const stop=auto(2,show,2600);bt.forEach((x,k)=>x.onclick=()=>{stop();show(k)})}
 if(b.type==="steps"){const im=el.querySelectorAll("img"),bt=el.nextElementSibling.querySelectorAll("button"),cap=el.querySelector(".lcap");
