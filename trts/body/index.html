@@ -26,13 +26,16 @@ h2 em,h3.sub em{font-style:normal;color:var(--ink);background:linear-gradient(tr
 h3.sub{font-size:23px;line-height:1.18;font-weight:800;color:var(--teal);letter-spacing:-.02em;margin-top:38px}
 .sublead{color:var(--grey);font-size:17px;line-height:1.5;margin-top:8px}
 .says{display:grid;gap:10px;margin-top:14px}
-.say{background:var(--mint);border-radius:16px;padding:12px 13px;display:grid;grid-template-columns:92px 1fr;column-gap:12px;align-items:start}
-.say img{grid-row:span 3;width:92px;height:92px;border-radius:14px;object-fit:cover;box-shadow:0 0 0 3px #fff}
+.say{background:var(--mint);border-radius:16px;padding:12px 13px 14px;display:grid;grid-template-columns:1fr}
+.sypics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.sypics img{width:100%;aspect-ratio:5/4;border-radius:12px;object-fit:cover;box-shadow:0 0 0 3px #fff}
 .say i{justify-self:start;font-style:normal;font-size:15px;font-weight:800;color:#fff;background:var(--teal);border-radius:99px;padding:4px 10px;white-space:nowrap}
-.say b{font-size:17px;line-height:1.3;font-weight:500;color:var(--teal);margin-top:6px}
-.say span{font-size:17px;line-height:1.35;color:#3d4a48;margin-top:4px}
-.say mark{font-weight:800;color:inherit;background:none;padding:0}
-.say.own{background:var(--teal)}.say.own i{background:#fff;color:var(--teal)}.say.own b,.say.own span{color:#fff}
+.say b{font-size:19px;line-height:1.35;font-weight:600;color:var(--teal);margin-top:8px}
+.say span{font-size:17px;line-height:1.45;color:#3d4a48;margin-top:4px}
+.say b mark{font-size:1.2em;font-weight:700;color:var(--red);background:none;padding:0}
+.say span mark{font-weight:600;color:inherit;background:none;padding:0}
+.syh .hb{font-size:1.25em}
+.say.own{background:var(--teal)}.say.own i{background:#fff;color:var(--teal)}.say.own b,.say.own span{color:#fff}.say.own b mark{color:var(--gold,#e8c777)}
 .saysafe{margin-top:12px;font-size:17px;font-weight:700;color:#b83227;text-align:center;line-height:1.35}
 .pillnote{margin-top:14px;background:var(--mint);color:var(--teal);font-weight:800;font-size:17px;line-height:1.3;text-align:center;padding:13px 14px;border-radius:14px}
 .pillnote.dark{background:var(--teal);color:#fff}
@@ -460,8 +463,8 @@ let html=`
 /* why care: six sayings, the page's own body part first. **words** = what staff read aloud, shown highlighted */
 const mk=t=>t.replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>");
 const SY=SH.sayings,syOrder=[...(P.sayFirst||[]),...SY.order.filter(k=>!(P.sayFirst||[]).includes(k))];
-html+=`<section class="w"><div class="rv">${K(SY.kicker)}<h2>${H(SY.h)}</h2><p class="lead">${tr(SY.lead)}</p></div>
-  <div class="says">${syOrder.map((k,i)=>{const s=SY.items[k];return `<div class="say${(P.sayFirst||[]).includes(k)?" own":""}"><img src="${A("say-"+k)}" alt="" loading="lazy"><i>${tr(s[0])}</i><b>${mk(tr(s[1]))}</b><span>${mk(tr(s[2]))}</span></div>`}).join("")}</div>
+html+=`<section class="w"><div class="rv">${K(SY.kicker)}<h2 class="syh">${H(SY.h)}</h2><p class="lead">${tr(SY.lead)}</p></div>
+  <div class="says">${syOrder.map((k,i)=>{const s=SY.items[k];return `<div class="say${(P.sayFirst||[]).includes(k)?" own":""}"><div class="sypics"><img src="${A("say-"+k)}" alt="" loading="lazy"><img src="${A("say-"+k+"-ph")}" alt="" loading="lazy"></div><i>${tr(s[0])}</i><b>${mk(tr(s[1]))}</b><span>${mk(tr(s[2]))}</span></div>`}).join("")}</div>
   <p class="saysafe">${tr(SY.safety)}</p></section>`;
 
 /* real sessions: TikTok / Facebook embeds, tap to play with sound */
