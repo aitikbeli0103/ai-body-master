@@ -326,8 +326,10 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .pairsbox .sublead{color:#dff1ec;font-weight:700}
 .pairsbox{position:relative}
 .one{position:relative;margin-top:14px}
-.one img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.one img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
 .one span{position:absolute;bottom:12px;font-size:17px;font-weight:800;color:#fff;padding:7px 9px;border-radius:14px}
+.one .L{left:10px!important;right:auto!important}
+.one .R{right:10px!important;left:auto!important}
 .one .ok{left:10px;background:rgba(19,98,89,.92)}
 .one .bad{right:10px;background:rgba(214,84,78,.94)}
 .sbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
@@ -588,7 +590,7 @@ const mk=t=>t.replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>");
 if(P.learn)document.body.classList.add("framed");
 (P.learn||[]).forEach((b,bi)=>{const id="lb"+bi;
 html+=`<section data-lb="${bi}" class="${bi%2?"":"w"}"><div class="rv">${K(b.kicker)}<h2>${H(b.h).replace(/\*\*(.+?)\*\*/g,'<b class="hb">$1</b>')}</h2>${b.lead?`<p class="lead">${num(tr(b.lead))}</p>`:""}</div>`;
-if(b.type==="compare"&&b.one)html+=`<div class="one rv"><img src="${A(b.one)}" alt="" loading="lazy"><span class="ok">${tr(b.la)}</span><span class="bad">${tr(b.lb)}</span></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
+if(b.type==="compare"&&b.one)html+=`<div class="one rv"><img src="${A(b.one)}" alt="" loading="lazy"><span class="L ${b.flip?"bad":"ok"}">${tr(b.flip?b.lb:b.la)}</span><span class="R ${b.flip?"ok":"bad"}">${tr(b.flip?b.la:b.lb)}</span></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 else if(b.type==="compare"&&b.side)html+=`<div class="sbs rv"><figure><img src="${A(b.a)}" alt="" loading="lazy"><figcaption class="ok">${tr(b.la)}</figcaption></figure><figure><img src="${A(b.b)}" alt="" loading="lazy"><figcaption class="bad">${tr(b.lb)}</figcaption></figure></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 else if(b.type==="compare")html+=`<div class="cmp rv" id="${id}"><img src="${A(b.b)}" alt=""><div class="cmpa"><img src="${A(b.a)}" alt=""></div><span class="ct1">${tr(b.la)}</span><span class="ct2">${tr(b.lb)}</span></div><div class="wsw cmpb"><button class="on">${tr(b.la)}</button><button class="hot">${tr(b.lb)}</button></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 if(b.type==="pics")html+=`<div class="hs cs${b.wide?" pwide":""}">${b.items.map(n=>`<div class="cause pcard"><img src="${A(n)}" alt="" loading="lazy"></div>`).join("")}</div>${cdots}${b.note?`<p class="tsrc pnote">${mk(tr(b.note))}</p>`:""}`;
