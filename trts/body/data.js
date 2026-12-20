@@ -115,9 +115,9 @@ window.LP_SHARED = {
     tabs: [T3("Assessment", "评估", "Penilaian", "Asesmen"), T3("Your plan", "你的计划", "Pelan anda", "Rencana Anda"), T3("How it feels", "护理感受", "Rasa sesi", "Rasanya seperti apa")],
   },
   pairs: {
-    h: [T3("Hurts here,", "不只是这里痛，", "Sakit di sini,", "Sakitnya di sini,"), T3("starts there.", "根源在更深处。", "puncanya lebih dalam.", "sumbernya di tempat lain.")],
-    lead: T3("Your body is connected.", "不是头痛医头，是用一套方法找出根源。", "Badan anda saling berkaitan.", "Tubuh Anda saling terhubung."),
-    from: T3("Hurts here", "这里痛", "Sakit di sini", "Sakit di sini"), to: T3("Often starts here", "常从这里开始", "Sering bermula di sini", "Sering berawal dari sini"),
+    h: [T3("Hurts here,", "头痛医头，脚痛医脚", "Sakit di sini,", "Sakitnya di sini,"), T3("starts there.", "", "puncanya lebih dalam.", "sumbernya di tempat lain.")],
+    lead: T3("Your body is connected.", "", "Badan anda saling berkaitan.", "Tubuh Anda saling terhubung."),
+    from: T3("Hurts here", "痛", "Sakit di sini", "Sakit di sini"), to: T3("Often starts here", "根源", "Sering bermula di sini", "Sering berawal dari sini"),
     items: [
       [T3("Headache", "头痛", "Sakit kepala", "Sakit kepala"), T3("Blocked neck & shoulders", "颈肩紧绷堵塞", "Leher & bahu tegang dan tersumbat", "Leher & bahu tersumbat")],
       [T3("Knee & leg pain", "膝盖与腿部疼痛", "Sakit lutut & kaki", "Nyeri lutut & kaki"), T3("Lower back", "下背痛", "Bahagian bawah belakang", "Punggung bawah")],
@@ -354,8 +354,8 @@ window.LP_PAGES = {
         res: [[T3("", "后脑勺贴得到"), T3("", "很好！继续保持，这就是**少女背**的样子。"), "nhwallok"], [T3("", "后脑勺贴不到"), T3("", "头已经往前伸了。就算还没看到包，**也该开始照顾颈肩了**。"), "nhwallbad"]] },
       { type: "pics", kicker: T3("", "日常养护建议"), h: [T3("", "6 个小习惯，"), T3("", "现在就能开始。")], lead: T3("", "左右滑动，一条一条看。"), items: ["nhpd1","nhpd2","nhpd3","nhpd4","nhpd5","nhpd6"] },
       { type: "cards", numLabel: T3("", "习惯 {n}"), kicker: T3("", "美人背的 6 个习惯"), h: [T3("", "每天做一点，"), T3("", "背影更年轻。")], lead: T3("", "没事的时候保养，才叫保养。"), book: true, cards: [
-        ["feel-photo", T3("", "来店里做，至少 [[1 小时]]"), [T3("", "AI Body Master"), T3("", "先评估颈肩"), T3("", "再慢慢放松")]],
-        ["nhh5", T3("", "在家做，每次至少 [[30 分钟]]"), [T3("", "一周 3 到 5 次"), T3("", "看电视、用电脑时一起做"), T3("", "绑着，轻松做就好")]],
+        ["feel-photo", T3("", "选项一：来店里做，至少 [[1 小时]]"), [T3("", "AI 师傅先评估颈肩"), T3("", "再慢慢放松"), T3("", "有人陪着做，更安心")]],
+        ["nhh5", T3("", "选项二：买回家做，每次至少 [[30 分钟]]"), [T3("", "也可以跟爸妈一起做"), T3("", "看电视、用电脑时一起做"), T3("", "一周 3 到 5 次")]],
         ["nhh1", T3("", "手机举到[[眼睛高]]"), [T3("", "不低头"), T3("", "手肘靠身"), T3("", "少滑一点")]],
         ["nhh2", T3("", "每 30 分钟[[抬头]]"), [T3("", "下巴内收"), T3("", "头往后靠"), T3("", "肩膀打开")]],
         ["nhh3", T3("", "枕头别[[太高]]"), [T3("", "托住颈部"), T3("", "仰睡更好"), T3("", "别叠两个")]],

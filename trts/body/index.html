@@ -318,12 +318,21 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .tabimg{position:relative;margin-top:14px;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,63,60,.12);aspect-ratio:1086/1448;background:#fff}
 .tabimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .45s,transform .6s}
 .tabimg img.on{opacity:1;transform:none}
-.pairsbox{margin-top:22px;background:#fff;border-radius:20px;padding:16px 12px;box-shadow:0 10px 30px rgba(20,63,60,.1)}
+.pairsbox{margin-top:22px;background:#143f3c;border-radius:20px;padding:18px 12px;box-shadow:0 10px 30px rgba(20,63,60,.25);color:#fff}
+.pairsbox .sub{color:#fff}.pairsbox .sub em{color:#ffd27a}
+.pairsbox .sublead{color:#dff1ec;font-weight:700}
+.pairsbox{position:relative}
+.pairsbox .wrong{display:block;text-align:center;padding:0 40px}
+.pairsbox .wrong .wt{display:block;font-size:1.3em;line-height:1.25}
+.pairsbox .xmark{position:absolute;top:-24px;right:-8px;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#e0504a;color:#fff;font-size:44px;font-weight:800;line-height:1;box-shadow:0 0 0 5px rgba(255,255,255,.9),0 8px 20px rgba(0,0,0,.35);animation:xpop 2.6s ease-in-out infinite}
+@keyframes xpop{0%{transform:scale(.2) rotate(-25deg);opacity:0}12%{transform:scale(1.25) rotate(6deg);opacity:1}22%{transform:scale(1) rotate(0)}85%{transform:scale(1)}100%{transform:scale(1)}}
+.pairsbox .pairrow figcaption{color:#fff}
+.pairsbox .parr{color:#ffd27a}
 .pairrow{display:grid;grid-template-columns:1fr 22px 1fr;gap:4px;align-items:center;margin-top:12px}
 .pairrow figure{position:relative;margin:0}
 .pairrow img{width:100%;aspect-ratio:442/274;object-fit:cover;border-radius:12px}
-.pairrow i{position:absolute;left:0;top:0;font-style:normal;font-size:15px;font-weight:800;color:#fff;padding:5px 9px;border-radius:12px 0 10px 0;background:#e0504a}
-.pairrow i.pt2{background:var(--teal)}
+.pairrow i{position:absolute;left:2%;top:4%;width:44%;height:22%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:17px;font-weight:800;color:#fff;border-radius:999px;background:#e8666b;white-space:nowrap}
+.pairrow i.pt2{left:3%;width:60%;height:21%;background:#136259}
 .pairrow figcaption{text-align:center;font-size:15px;font-weight:700;line-height:1.25;margin-top:5px;min-height:30px}
 .parr{text-align:center;color:var(--teal);font-weight:800;font-size:18px;margin-top:-30px}
 .tabp{display:none;margin-top:14px}
@@ -458,6 +467,8 @@ html[lang=ms] .prods,html[lang=id] .prods{grid-template-columns:repeat(2,1fr)}
 .pcard{background:#fff;border:2px solid var(--mint-2)}
 .pcard img{display:block;width:100%;height:auto}
 .pwide .pcard{flex:0 0 780px}
+.tsrc.famnote{background:var(--mint);border-radius:16px;padding:14px 16px;margin:14px 10px 0;line-height:1.4;font-size:19px;font-weight:700;color:var(--ink)}
+.famnote mark{font-size:1.2em}
 .pnote{font-size:17px;color:var(--teal-d);font-weight:700;margin-top:10px}
 .tsrc{font-size:15px;color:var(--grey);text-align:center;margin-top:6px}
 .lpic{margin-top:18px;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,63,60,.14)}
@@ -569,7 +580,7 @@ if(b.type==="tabs")html+=`<div class="ltabs">${b.items.map((it,i)=>`<button clas
 if(b.type==="wall")html+=`<div class="wall rv" id="${id}">${b.res.map((r,i)=>`<img class="${i?"":"on"}" src="${A(r[2])}" alt="">`).join("")}<span class="gt">${tr(b.gap)}</span></div>
   <div class="wsw">${b.res.map((r,i)=>`<button class="${i?"":"on"}${i?" hot":""}">${tr(r[0])}</button>`).join("")}</div><p class="wres"></p>
   <div class="lrows">${b.steps.map((t,i)=>`<div class="lrow"><i>${i+1}</i><div><p>${mk(tr(t))}</p></div></div>`).join("")}</div>`;
-if(b.type==="cards")html+=`${b.cards?cardsHtml(b.cards,b.numLabel):""}`;
+if(b.type==="cards")html+=`${b.cards?cardsHtml(b.cards,b.numLabel):""}${b.note?`<p class="tsrc pnote famnote">${mk(tr(b.note))}</p>`:""}`;
 if(b.book)html+=`<a class="btn btn-wa wa" href="#" style="margin-top:20px">${BOOK}</a>`;
 html+=`</section>`});
 
@@ -620,7 +631,7 @@ if(W){
   if(W.note)html+=`<div class="pillnote">${tr(W.note)}</div>`;
 }
 const PR=SH.pairs;
-html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${H(PR.h)}</h3><p class="sublead">${tr(PR.lead)}</p>${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy">${i?"":`<i class="pt1">${tr(PR.from)}</i>`}<figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy">${i?"":`<i class="pt2">${tr(PR.to)}</i>`}<figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
+html+=`<div class="pairsbox"><h3 class="sub" style="margin-top:0">${lang==="zh"?`<span class="wrong"><b class="xmark">✕</b><span class="wt">${tr(PR.h[0]).split("，").join("<br>")}</span></span>`:H(PR.h)}</h3>${lang==="zh"?"":`<p class="sublead">${tr(PR.lead)}</p>`}${PR.items.map((p,i)=>`<div class="pairrow"><figure><img src="${A("pair"+(i+1)+"a")}" alt="" loading="lazy"><i class="pt1">${tr(PR.from)}</i><figcaption>${tr(p[0])}</figcaption></figure><span class="parr">→</span><figure><img src="${A("pair"+(i+1)+"b")}" alt="" loading="lazy"><i class="pt2">${tr(PR.to)}</i><figcaption>${tr(p[1])}</figcaption></figure></div>`).join("")}<div class="pillnote">${tr(PR.note)}</div></div></section>`;
 
 /* causes */
 const C=P.causes;
