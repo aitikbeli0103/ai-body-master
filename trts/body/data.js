@@ -69,11 +69,11 @@ window.LP_SHARED = {
     kicker: T3("Our technology", "我们的技术", "Teknologi kami", "Teknologi kami"),
     h: [T3("Acupuncture or", "**针灸**还是", "Akupunktur atau", "Akupunktur atau"), T3("needle-free?", "**无针**？", "tanpa jarum?", "tanpa jarum?")],
     lead: T3("Same pathways. A gentler way.", "相同的经络通道，更温和的方式。", "Laluan tenaga yang sama. Cara lebih lembut.", "Jalur meridian yang sama. Cara yang lebih lembut."),
-    head: [T3("Acupuncture", "针灸", "Akupunktur", "Akupunktur"), T3("Needle-free probe", "无针经络探头", "Prob tanpa jarum", "Probe tanpa jarum")],
+    head: [T3("Acupuncture", "针灸", "Akupunktur", "Akupunktur"), T3("Needle-free probe", "无针针灸 + RF", "Prob tanpa jarum", "Probe tanpa jarum")],
     rows: [
       [T3("Needles", "针", "Jarum", "Jarum"), T3("Yes", "有", "Ada", "Ya"), T3("No needles", "无需用针", "Tanpa jarum", "Tanpa jarum")],
       [T3("Marks", "印记", "Tanda", "Bekas"), T3("Sometimes", "有时会有", "Kadang-kadang", "Kadang ada"), T3("No marks", "无印记", "Tiada tanda", "Tanpa bekas")],
-      [T3("Feeling", "感觉", "Rasa", "Sensasi"), T3("Needle prick", "针刺感", "Rasa cucuk jarum", "Tusukan jarum"), T3("Gentle tingling and warmth", "温和的酥麻感和暖意", "Rasa menggeletar halus dan hangat", "Kesemutan lembut dan rasa hangat")],
+      [T3("Feeling", "感觉", "Rasa", "Sensasi"), T3("Needle prick", "针刺感", "Rasa cucuk jarum", "Tusukan jarum"), T3("Gentle tingling and warmth", "RF 深热，暖暖的", "Rasa menggeletar halus dan hangat", "Kesemutan lembut dan rasa hangat")],
       [T3("Area", "范围", "Kawasan", "Cakupan"), T3("Single points", "单个穴位", "Satu titik", "Titik tunggal"), T3("Points plus the 12 meridians", "穴位加上12条经络通道", "Titik berserta 12 laluan tenaga", "Titik plus 12 jalur meridian")],
       [T3("After", "之后", "Selepas", "Setelahnya"), T3("Rest", "需要休息", "Perlu rehat", "Perlu istirahat"), T3("Back to your day", "可立即恢复日常", "Boleh terus aktiviti harian", "Langsung beraktivitas lagi")],
     ],
