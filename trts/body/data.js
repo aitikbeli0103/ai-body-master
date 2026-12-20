@@ -324,6 +324,7 @@ window.LP_PAGES = {
 
   /* ------------------------------ NECK HUMP 富贵包 (Chinese draft 2026-12-16, en/ms after owner approves) ------------------------------ */
   "neck-hump": {
+    pairsAfter: 8, lateLb: 11,
     langs: ["zh"],
     sayFirst: ["neck"],
     wa: "Hi TikBeli, I have a neck hump. I'd like to book the AI Body Master 1st Trial RM{p} ({l}) with a free assessment.",
