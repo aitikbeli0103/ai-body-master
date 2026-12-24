@@ -334,7 +334,7 @@ h2 .hb.xl,h3 .hb.xl{font-size:2.6em}
 .one .bad{right:10px;background:rgba(214,84,78,.94)}
 .sbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .sbs figure{margin:0;position:relative}
-.sbs img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.sbs img,.sbs video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
 .sbs figcaption{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;font-size:19px;font-weight:800;color:#fff;padding:8px 6px;border-radius:14px}
 .sbs .ok{background:rgba(19,98,89,.92)}
 .sbs .bad{background:rgba(214,84,78,.94)}
@@ -591,7 +591,7 @@ if(P.learn)document.body.classList.add("framed");
 (P.learn||[]).forEach((b,bi)=>{const id="lb"+bi;
 html+=`<section data-lb="${bi}" class="${bi%2?"":"w"}"><div class="rv">${K(b.kicker)}<h2>${H(b.h).replace(/\*\*(.+?)\*\*/g,'<b class="hb">$1</b>')}</h2>${b.lead?`<p class="lead">${num(tr(b.lead))}</p>`:""}</div>`;
 if(b.type==="compare"&&b.one)html+=`<div class="one rv"><img src="${A(b.one)}" alt="" loading="lazy"><span class="L ${b.flip?"bad":"ok"}">${tr(b.flip?b.lb:b.la)}</span><span class="R ${b.flip?"ok":"bad"}">${tr(b.flip?b.la:b.lb)}</span></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
-else if(b.type==="compare"&&b.side)html+=`<div class="sbs rv"><figure><img src="${A(b.a)}" alt="" loading="lazy"><figcaption class="ok">${tr(b.la)}</figcaption></figure><figure><img src="${A(b.b)}" alt="" loading="lazy"><figcaption class="bad">${tr(b.lb)}</figcaption></figure></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
+else if(b.type==="compare"&&b.side)html+=`<div class="sbs rv"><figure>${b.vids?`<video src="assets/${b.a}.mp4" poster="${A(b.a)}" autoplay muted loop playsinline preload="metadata"></video>`:`<img src="${A(b.a)}" alt="" loading="lazy">`}<figcaption class="ok">${tr(b.la)}</figcaption></figure><figure>${b.vids?`<video src="assets/${b.b}.mp4" poster="${A(b.b)}" autoplay muted loop playsinline preload="metadata"></video>`:`<img src="${A(b.b)}" alt="" loading="lazy">`}<figcaption class="${b.neutral?"ok":"bad"}">${tr(b.lb)}</figcaption></figure></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 else if(b.type==="compare")html+=`<div class="cmp rv" id="${id}"><img src="${A(b.b)}" alt=""><div class="cmpa"><img src="${A(b.a)}" alt=""></div><span class="ct1">${tr(b.la)}</span><span class="ct2">${tr(b.lb)}</span></div><div class="wsw cmpb"><button class="on">${tr(b.la)}</button><button class="hot">${tr(b.lb)}</button></div>${b.note?`<p class="cmpn">${mk(tr(b.note))}</p>`:""}`;
 if(b.type==="pics")html+=`<div class="hs cs${b.wide?" pwide":""}">${b.items.map(n=>`<div class="cause pcard"><img src="${A(n)}" alt="" loading="lazy"></div>`).join("")}</div>${cdots}${b.note?`<p class="tsrc pnote">${mk(tr(b.note))}</p>`:""}`;
 if(b.type==="steps")html+=`<div class="lstage rv" id="${id}">${b.items.map((it,i)=>`<img class="${i?"":"on"}" src="${A(it[0])}" alt="" loading="lazy">`).join("")}<div class="lcap"></div></div><div class="lsteps">${b.items.map((it,i)=>`<button class="${i?"":"on"}"><i>${i+1}</i>${tr(it[1])}</button>`).join("")}</div>`;
