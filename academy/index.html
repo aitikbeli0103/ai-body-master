@@ -64,6 +64,21 @@ th{background:#6c45e0;color:#fff;font-weight:800;text-align:left;padding:10px;fo
 #lm{display:none;position:fixed;inset:0;z-index:40}#lm.on{display:block}#lm>div{position:absolute;top:calc(62px + env(safe-area-inset-top));right:max(12px,calc(50vw - 308px));background:#fff;border-radius:22px;padding:8px;box-shadow:0 14px 40px -8px rgba(60,40,160,.5);min-width:240px}
 #lm button{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 14px;border-radius:16px;font-size:19px;font-weight:700;text-align:left}#lm button b{min-width:48px;color:#4d24b0}#lm .on{background:#efeaff}
 .disc{font-size:16px;line-height:1.45;color:#3a3f7a;font-weight:600;margin:20px 6px}
+/* front-page look (owner 2026-12-27): the same page colour, glass cards and rim as the front page of AI Body Master */
+html,body{background:#fcf3ee}
+body{background:radial-gradient(360px 320px at 0% 0%,rgba(255,200,220,.55),transparent 70%),radial-gradient(380px 340px at 100% 18%,rgba(200,215,255,.6),transparent 70%),radial-gradient(360px 320px at 100% 90%,rgba(225,210,255,.5),transparent 70%),#fcf3ee;background-attachment:fixed}
+#top,#rd.on{background:rgba(253,240,243,.95)}
+.card,.tile,#top button,#rs,.srch,.chip:not(.on),.note{--rim:linear-gradient(135deg,#ffb3d6 0%,#fff 20%,#9fe6ff 40%,#fff 58%,#c9b2ff 76%,#ffc9a3 92%) border-box}
+.card,.tile{background:linear-gradient(180deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,.12) 38%,rgba(255,255,255,0) 55%) padding-box,linear-gradient(160deg,rgba(255,255,255,.86),rgba(255,255,255,.6)) padding-box,var(--rim);border:1.5px solid transparent;border-radius:20px;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -10px 18px -14px rgba(139,92,246,.25),0 8px 24px rgba(139,92,246,.15)}
+.mer{border-left:8px solid var(--c)}
+#top button{border-radius:50%;background:linear-gradient(160deg,#fff,rgba(235,232,255,.9)) padding-box,var(--rim);border:1.5px solid transparent;box-shadow:inset 0 2px 1px #fff,inset 0 -4px 8px -4px rgba(110,90,220,.35),0 6px 14px -8px rgba(90,70,200,.5)}
+#top h1{letter-spacing:-.02em}
+.srch,#rs{background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.75)) padding-box,var(--rim);border:1.5px solid transparent;box-shadow:0 8px 24px rgba(139,92,246,.15)}
+.chip:not(.on){background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(240,234,255,.85)) padding-box,var(--rim);border:1.5px solid transparent}
+.chip.on:not([style]),.rdb:not(.on){background:linear-gradient(180deg,#3b3a9a,#1d1f63);color:#fff}
+.h2{color:#151a4d;letter-spacing:-.01em}.row .t,.tile .t{color:#1e2466}.nb,.lb{color:#3440a8}
+.big{background:linear-gradient(95deg,#ff8a00,#ff5f8a 50%,#c13cd6)}
+th{background:#3440a8}
 </style></head><body>
 <div id="top"><button id="bk" aria-label="Back"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2c2b45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><h1 id="ti"></h1><button id="hm" aria-label="Search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6c45e0" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button><button id="lg" aria-haspopup="listbox"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2b2a7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0 M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20 M2 12h20"/></svg><span id="lgc"></span></button></div><div id="lm"></div>
 <div id="rd"><button class="rdb" data-rd="p"></button><button id="rs" data-rs="1"></button></div>
