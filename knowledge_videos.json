@@ -36,14 +36,15 @@
     {
       "id": "bladder7",
       "look": "points",
-      "dur": "1:58",
+      "dur": "",
       "poster": {
         "en": "videos/bladder-lesson7-poster-en.jpg",
         "zh": "videos/bladder-lesson7-poster-zh.jpg"
       },
       "src": {
         "en": "videos/bladder-lesson7-en.mp4",
-        "zh": "videos/bladder-lesson7-zh-v2.mp4"
+        "zh": "videos/bladder-lesson7-zh-v2.mp4",
+        "ms": "videos/bladder-lesson7-ms.mp4"
       },
       "title": {
         "en": "Lesson 7: The Bladder Meridian",
@@ -59,12 +60,14 @@
     {
       "id": "gallbladder8",
       "look": "points",
-      "dur": "1:51",
+      "dur": "",
       "poster": {
         "zh": "videos/gallbladder-lesson8-poster-zh.jpg"
       },
       "src": {
-        "zh": "videos/gallbladder-lesson8-zh.mp4"
+        "en": "videos/gallbladder-lesson8-en.mp4",
+        "zh": "videos/gallbladder-lesson8-zh.mp4",
+        "ms": "videos/gallbladder-lesson8-ms.mp4"
       },
       "title": {
         "en": "Lesson 8: The Gallbladder Meridian",
@@ -87,7 +90,8 @@
       },
       "src": {
         "en": "videos/gallstones-lesson8-v3-en.mp4",
-        "zh": "videos/gallstones-lesson8-v3-zh.mp4"
+        "zh": "videos/gallstones-lesson8-v3-zh.mp4",
+        "ms": "videos/gallstones-lesson8-v3-ms.mp4"
       },
       "title": {
         "en": "Gastric or gallstones?",
@@ -103,12 +107,14 @@
     {
       "id": "liver10",
       "look": "points",
-      "dur": "1:57",
+      "dur": "",
       "poster": {
         "zh": "videos/liver-lesson10-poster-zh.jpg"
       },
       "src": {
-        "zh": "videos/liver-lesson10-zh.mp4"
+        "en": "videos/liver-lesson10-en.mp4",
+        "zh": "videos/liver-lesson10-zh.mp4",
+        "ms": "videos/liver-lesson10-ms.mp4"
       },
       "title": {
         "en": "Lesson 10: The Liver Meridian",
@@ -124,12 +130,14 @@
     {
       "id": "liverwomen10",
       "look": "points",
-      "dur": "1:25",
+      "dur": "",
       "poster": {
         "zh": "videos/liver-lesson10-women-poster-zh.jpg"
       },
       "src": {
-        "zh": "videos/liver-lesson10-women-zh.mp4"
+        "en": "videos/liver-lesson10-women-en.mp4",
+        "zh": "videos/liver-lesson10-women-zh.mp4",
+        "ms": "videos/liver-lesson10-women-ms.mp4"
       },
       "title": {
         "en": "Period pain and breast tenderness",
@@ -145,12 +153,14 @@
     {
       "id": "livereyes10",
       "look": "points",
-      "dur": "1:24",
+      "dur": "",
       "poster": {
         "zh": "videos/liver-lesson10-eyes-sleep-poster-zh.jpg"
       },
       "src": {
-        "zh": "videos/liver-lesson10-eyes-sleep-zh.mp4"
+        "en": "videos/liver-lesson10-eyes-sleep-en.mp4",
+        "zh": "videos/liver-lesson10-eyes-sleep-zh.mp4",
+        "ms": "videos/liver-lesson10-eyes-sleep-ms.mp4"
       },
       "title": {
         "en": "Dry eyes and poor sleep",
