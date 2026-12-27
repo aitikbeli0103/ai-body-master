@@ -54,9 +54,19 @@ th{background:#6c45e0;color:#fff;font-weight:800;text-align:left;padding:10px;fo
 .ph{width:100%;border-radius:18px;display:block;margin:0 0 12px}
 .clock{display:flex;align-items:center;gap:12px;padding:8px 4px;border-bottom:1px solid #ebe6fb;width:100%;text-align:left}.clock .h{width:100px;font-weight:800;font-size:18px;flex:none}
 .th{float:right;width:108px;height:180px;border-radius:16px;margin:0 0 6px 12px;background-repeat:no-repeat;border:1.5px solid #ebe6fb}.card:has(.th){overflow:hidden}
+.hs{margin:0 2px 10px}.hs>div:first-child{display:flex;justify-content:space-between;align-items:center;font-size:18px;color:#3d4270}.hs>div:first-child button{min-height:44px;padding:0 10px;font-weight:800;color:#6c45e0;font-size:17px}
+.nb{margin-left:auto;flex:none;font-size:25px;font-weight:800;color:#4d24b0;text-align:center;line-height:1.05}.nb small{display:block;font-size:14px;color:#5a5f8a}
+#top #lg{flex-direction:column;gap:1px;min-width:52px;color:#2b2a7a}#lgc{font-size:13px;font-weight:800;line-height:1}
+#rd{max-width:640px;margin:auto;padding:4px 12px 2px;display:flex;gap:8px;z-index:19}#rd.on{position:sticky;top:calc(64px + env(safe-area-inset-top));background:rgba(247,240,255,.94);padding-bottom:8px}
+.rdb,#rs{min-height:48px;border-radius:999px;font-size:18px;font-weight:800;padding:0 16px;white-space:nowrap}.rdb{background:#6c45e0;color:#fff}.rdb.on{background:#c8202b}#rs{display:flex;align-items:center;gap:7px;background:#fff;color:#4d24b0;border:2px solid #d9ccff;font-size:16px;min-width:0}
+.rdn{outline:4px solid #ffb347;outline-offset:2px}#sheet .rdb{margin-bottom:10px}
+.vl button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;border-radius:16px;border:2px solid #e3dcfb;margin:0 0 8px;padding:6px 16px;font-size:18px;text-align:left}.vl .on{background:#efeaff;border-color:#6c45e0}
+#lm{display:none;position:fixed;inset:0;z-index:40}#lm.on{display:block}#lm>div{position:absolute;top:calc(62px + env(safe-area-inset-top));right:max(12px,calc(50vw - 308px));background:#fff;border-radius:22px;padding:8px;box-shadow:0 14px 40px -8px rgba(60,40,160,.5);min-width:240px}
+#lm button{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 14px;border-radius:16px;font-size:19px;font-weight:700;text-align:left}#lm button b{min-width:48px;color:#4d24b0}#lm .on{background:#efeaff}
 .disc{font-size:16px;line-height:1.45;color:#3a3f7a;font-weight:600;margin:20px 6px}
 </style></head><body>
-<div id="top"><button id="bk" aria-label="Back"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2c2b45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><h1 id="ti"></h1><button id="hm" aria-label="Search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6c45e0" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button></div>
+<div id="top"><button id="bk" aria-label="Back"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2c2b45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><h1 id="ti"></h1><button id="hm" aria-label="Search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6c45e0" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button><button id="lg" aria-haspopup="listbox"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2b2a7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0-20 0 M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20 M2 12h20"/></svg><span id="lgc"></span></button></div><div id="lm"></div>
+<div id="rd"><button class="rdb" data-rd="p"></button><button id="rs" data-rs="1"></button></div>
 <div id="app"></div><div id="sheet"></div>
-<script src="data.js?v=1c0874c8"></script><script src="notes.js?v=1ebb7037"></script><script src="cards.js?v=f10bccb3"></script><script src="app.js?v=7474e3d8"></script>
+<script src="data.js?v=266c7691"></script><script src="notes.js?v=1ebb7037"></script><script src="cards.js?v=f10bccb3"></script><script src="app.js?v=ee99478a"></script>
 </body></html>
