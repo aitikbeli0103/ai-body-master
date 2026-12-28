@@ -49,13 +49,16 @@
       "title": {
         "en": "Lesson 7: The Bladder Meridian",
         "zh": "第7课：膀胱经",
-        "ms": "Pelajaran 7: Meridian Pundi Kencing"
+        "ms": "Pelajaran 7: Meridian Pundi Kencing",
+        "id": "Pelajaran 7: Meridian Kandung Kemih"
       },
       "sub": {
         "en": "Where it runs and how it helps your back and neck feel lighter",
         "zh": "它走哪里、怎么帮你的腰背颈松一松",
-        "ms": "Di mana ia lalu dan bagaimana ia membantu belakang & leher terasa ringan"
-      }
+        "ms": "Di mana ia lalu dan bagaimana ia membantu belakang & leher terasa ringan",
+        "id": "Di mana jalurnya dan bagaimana ia membantu punggung serta leher terasa ringan"
+      },
+      "srcId": "videos/bladder-lesson7-id.mp4"
     },
     {
       "id": "gallbladder8",
@@ -72,13 +75,16 @@
       "title": {
         "en": "Lesson 8: The Gallbladder Meridian",
         "zh": "第8课：胆经",
-        "ms": "Pelajaran 8: Meridian Hempedu"
+        "ms": "Pelajaran 8: Meridian Hempedu",
+        "id": "Pelajaran 8: Meridian Kandung Empedu"
       },
       "sub": {
         "en": "Migraine, bitter mouth, poor digestion: how a soothed gallbladder meridian helps",
         "zh": "偏头痛、口苦、消化不良？胆经怎么疏通",
-        "ms": "Migrain, mulut pahit, penghadaman lemah: cara meridian hempedu dilegakan"
-      }
+        "ms": "Migrain, mulut pahit, penghadaman lemah: cara meridian hempedu dilegakan",
+        "id": "Migrain, mulut pahit, pencernaan lemah: cara melancarkan meridian kandung empedu"
+      },
+      "srcId": "videos/gallbladder-lesson8-id.mp4"
     },
     {
       "id": "gallstones8",
@@ -96,13 +102,16 @@
       "title": {
         "en": "Gastric or gallstones?",
         "zh": "胃痛？还是胆生石？",
-        "ms": "Gastrik atau batu karang hempedu?"
+        "ms": "Gastrik atau batu karang hempedu?",
+        "id": "Maag atau batu empedu?"
       },
       "sub": {
         "en": "Lesson 8: 2 minutes to tell them apart",
         "zh": "第8课：两分钟分清楚",
-        "ms": "Pelajaran 8: 2 minit untuk membezakannya"
-      }
+        "ms": "Pelajaran 8: 2 minit untuk membezakannya",
+        "id": "Pelajaran 8: 2 menit untuk membedakannya"
+      },
+      "srcId": "videos/gallstones-lesson8-v3-id.mp4"
     },
     {
       "id": "liver10",
@@ -119,13 +128,16 @@
       "title": {
         "en": "Lesson 10: The Liver Meridian",
         "zh": "第10课：肝经",
-        "ms": "Pelajaran 10: Meridian Hati"
+        "ms": "Pelajaran 10: Meridian Hati",
+        "id": "Pelajaran 10: Meridian Hati"
       },
       "sub": {
         "en": "Short temper, poor sleep, dry eyes: how a soothed liver meridian helps",
         "zh": "爱发脾气、失眠、眼睛干？肝经怎么疏通",
-        "ms": "Cepat marah, tidur terganggu, mata kering: cara meridian hati dilegakan"
-      }
+        "ms": "Cepat marah, tidur terganggu, mata kering: cara meridian hati dilegakan",
+        "id": "Mudah marah, susah tidur, mata kering: cara melancarkan meridian hati"
+      },
+      "srcId": "videos/liver-lesson10-id.mp4"
     },
     {
       "id": "liverwomen10",
@@ -142,13 +154,16 @@
       "title": {
         "en": "Period pain and breast tenderness",
         "zh": "经前胸胀、经痛别忍！",
-        "ms": "Senggugut dan payudara sakit"
+        "ms": "Senggugut dan payudara sakit",
+        "id": "Nyeri haid dan payudara nyeri"
       },
       "sub": {
         "en": "Lesson 10: period and breast discomfort, soothe the liver meridian",
         "zh": "第10课：月经、乳腺不舒服？疏通肝经",
-        "ms": "Pelajaran 10: haid dan payudara tidak selesa, legakan meridian hati"
-      }
+        "ms": "Pelajaran 10: haid dan payudara tidak selesa, legakan meridian hati",
+        "id": "Pelajaran 10: haid dan payudara tidak nyaman, lancarkan meridian hati"
+      },
+      "srcId": "videos/liver-lesson10-women-id.mp4"
     },
     {
       "id": "livereyes10",
@@ -165,13 +180,16 @@
       "title": {
         "en": "Dry eyes and poor sleep",
         "zh": "眼干失眠，疏通肝经！",
-        "ms": "Mata kering dan susah tidur"
+        "ms": "Mata kering dan susah tidur",
+        "id": "Mata kering dan susah tidur"
       },
       "sub": {
         "en": "Lesson 10: tired eyes, poor sleep? Soothe the liver meridian first",
         "zh": "第10课：眼睛累、睡不好？先疏通肝经",
-        "ms": "Pelajaran 10: mata letih, tidur terganggu? Legakan meridian hati dulu"
-      }
+        "ms": "Pelajaran 10: mata letih, tidur terganggu? Legakan meridian hati dulu",
+        "id": "Pelajaran 10: mata lelah, susah tidur? Lancarkan meridian hati dulu"
+      },
+      "srcId": "videos/liver-lesson10-eyes-sleep-id.mp4"
     },
     {
       "id": "tour",
