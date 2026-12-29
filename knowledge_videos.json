@@ -65,6 +65,7 @@
       "look": "points",
       "dur": "",
       "poster": {
+        "en": "videos/gallbladder-lesson8-poster-en.jpg",
         "zh": "videos/gallbladder-lesson8-poster-zh.jpg"
       },
       "src": {
@@ -118,6 +119,7 @@
       "look": "points",
       "dur": "",
       "poster": {
+        "en": "videos/liver-lesson10-poster-en.jpg",
         "zh": "videos/liver-lesson10-poster-zh.jpg"
       },
       "src": {
@@ -144,6 +146,7 @@
       "look": "points",
       "dur": "",
       "poster": {
+        "en": "videos/liver-lesson10-women-poster-en.jpg",
         "zh": "videos/liver-lesson10-women-poster-zh.jpg"
       },
       "src": {
@@ -170,6 +173,7 @@
       "look": "points",
       "dur": "",
       "poster": {
+        "en": "videos/liver-lesson10-eyes-sleep-poster-en.jpg",
         "zh": "videos/liver-lesson10-eyes-sleep-poster-zh.jpg"
       },
       "src": {
