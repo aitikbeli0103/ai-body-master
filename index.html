@@ -141,7 +141,8 @@ iframe{display:block;border:0;width:100%;flex:1;min-height:0}
   function openApp(version) { frame.src = 'app.html?v=' + version + passQuery(); }
   /* the public health pages link here with ?cond=<id>&lg=xx: hand those two on to the app (nothing else) */
   function passQuery() { var extra = ''; try { var m = /[?&]cond=(yd[a-z]{2}_\d{1,40})(?:&|$)/.exec(window.location.search); if (m) extra += '&cond=' + m[1];
-    var l = /[?&]lg=(en|zh|ms)(?:&|$)/.exec(window.location.search); if (l) extra += '&lg=' + l[1]; } catch (e) {} return extra; }
+    var l = /[?&]lg=(en|zh|ms|id)(?:&|$)/.exec(window.location.search); if (l) extra += '&lg=' + l[1];
+    var o = /[?&]open=academy(?:&|$)/.test(window.location.search), w = /[?&]site=(en|zh|ms|id|th|km|my)(?:&|$)/.exec(window.location.search); if (o) extra += '&open=academy' + (w ? '&site=' + w[1] : ''); } catch (e) {} return extra; }
   function fresh() { openApp('t' + new Date().getTime()); }   // the old way: a new address, so a fresh download
 
   function start() {
